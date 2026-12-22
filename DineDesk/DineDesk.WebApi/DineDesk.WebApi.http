@@ -1,0 +1,6 @@
+@DineDesk.WebApi_HostAddress = http://localhost:5113
+
+GET {{DineDesk.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

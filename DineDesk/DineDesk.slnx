@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DineDesk.Business/DineDesk.Business.csproj" />
+  <Project Path="DineDesk.DataAccess/DineDesk.DataAccess.csproj" />
+  <Project Path="DineDesk.DTO/DineDesk.DTO.csproj" />
+  <Project Path="DineDesk.Entity/DineDesk.Entity.csproj" />
+  <Project Path="DineDesk.WebApi/DineDesk.WebApi.csproj" />
+  <Project Path="DineDesk.WebUI/DineDesk.WebUI.csproj" />
+</Solution>

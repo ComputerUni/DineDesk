@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "nZc03Uhnit8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\DineDesk.WebApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
