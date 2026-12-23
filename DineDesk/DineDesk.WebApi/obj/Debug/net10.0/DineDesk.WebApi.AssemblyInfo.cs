@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8607951420e3db40c4819c3bbc09117fb3afbf8e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c2d64b2c0b72772df5224f44bc34499ca6c6a98")]
 [assembly: System.Reflection.AssemblyProductAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

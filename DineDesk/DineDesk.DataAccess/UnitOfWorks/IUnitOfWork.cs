@@ -1,4 +1,4 @@
-﻿namespace DineDesk.DataAccess.UnitOfWork;
+﻿namespace DineDesk.DataAccess.UnitOfWorks;
 
 public interface IUnitOfWork
 {
