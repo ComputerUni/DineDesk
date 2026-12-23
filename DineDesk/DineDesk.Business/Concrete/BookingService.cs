@@ -17,7 +17,7 @@ public class BookingService(IBookingRepository _repository, IUnitOfWork _unitOfW
 
     public async Task<BaseResult<object>> DeleteAsync(Booking entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Rezervasyon bilgisi başarıyla silindi.");
     }

@@ -34,7 +34,7 @@ public class AuditSaveChangesInterceptor : SaveChangesInterceptor
 
             if (entry.State is EntityState.Deleted)
             {
-                entry.State = EntityState.Deleted;
+                entry.State = EntityState.Modified;
                 ((BaseEntity)entry.Entity).IsDeleted = true;
                 eventData.Context.Entry(baseEntity).Property(x => x.CreatedAt).IsModified = false;
                 eventData.Context.Entry(baseEntity).Property(x => x.UpdatedAt).CurrentValue = DateTime.UtcNow;

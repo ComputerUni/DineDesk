@@ -17,7 +17,7 @@ public class ContactService(IContactRepository _repository, IUnitOfWork _unitOfW
 
     public async Task<BaseResult<object>> DeleteAsync(Contact entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("İletişim bilgisi başarıyla silindi.");
     }

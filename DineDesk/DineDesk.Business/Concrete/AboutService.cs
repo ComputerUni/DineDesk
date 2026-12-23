@@ -17,7 +17,7 @@ public class AboutService(IAboutRepository _repository, IUnitOfWork _unitOfWork)
 
     public async Task<BaseResult<object>> DeleteAsync(About entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Hakkımda bilgisi başarıyla silindi.");
     }

@@ -17,7 +17,7 @@ public class FeatureService(IFeatureRepository _repository, IUnitOfWork _unitOfW
 
     public async Task<BaseResult<object>> DeleteAsync(Feature entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Özellik bilgisi başarıyla silindi.");
     }

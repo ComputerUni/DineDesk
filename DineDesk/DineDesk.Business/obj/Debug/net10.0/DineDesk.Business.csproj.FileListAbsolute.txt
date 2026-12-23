@@ -16,3 +16,5 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\obj\Debug\net10.0\Di
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\obj\Debug\net10.0\refint\DineDesk.Business.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\obj\Debug\net10.0\DineDesk.Business.pdb
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\obj\Debug\net10.0\ref\DineDesk.Business.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\bin\Debug\net10.0\DineDesk.DTO.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.Business\bin\Debug\net10.0\DineDesk.DTO.pdb

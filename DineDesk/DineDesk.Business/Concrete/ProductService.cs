@@ -17,7 +17,7 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
 
     public async Task<BaseResult<object>> DeleteAsync(Product entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Ürün bilgisi başarıyla silindi.");
     }

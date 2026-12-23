@@ -17,7 +17,7 @@ public class CategoryService(ICategoryRepository _repository, IUnitOfWork _unitO
 
     public async Task<BaseResult<object>> DeleteAsync(Category entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Kategori bilgisi başarıyla silindi.");
     }

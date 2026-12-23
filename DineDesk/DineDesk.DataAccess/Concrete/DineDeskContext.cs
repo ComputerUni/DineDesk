@@ -1,10 +1,32 @@
-﻿using DineDesk.Entity.Entities;
+﻿using DineDesk.Entity.Common;
+using DineDesk.Entity.Entities;
 using Microsoft.EntityFrameworkCore;
+using System.Reflection;
 
 namespace DineDesk.DataAccess.Concrete;
 
 public class DineDeskContext(DbContextOptions options) : DbContext(options)
 {
+
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        base.OnModelCreating(modelBuilder);
+
+        foreach(var entityType in modelBuilder.Model.GetEntityTypes())
+        {
+            if(typeof(BaseEntity).IsAssignableFrom(entityType.ClrType))
+            {
+                var method = typeof(DineDeskContext).GetMethod(nameof(SoftDeleteFilter), BindingFlags.Static | BindingFlags.NonPublic)!.MakeGenericMethod(entityType.ClrType);
+                method.Invoke(null, new object[] { modelBuilder });
+            }
+        } 
+    }
+
+    private static void SoftDeleteFilter<T>(ModelBuilder builder) where T : BaseEntity
+    {
+        builder.Entity<T>().HasQueryFilter(x => !x.IsDeleted);
+    }
+
     public DbSet<About> Abouts { get; set; }
     public DbSet<Booking> Bookings { get; set; }
     public DbSet<Category> Categories { get; set; }

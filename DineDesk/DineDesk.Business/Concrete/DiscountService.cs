@@ -17,7 +17,7 @@ public class DiscountService(IDiscountRepository _repository, IUnitOfWork _unitO
 
     public async Task<BaseResult<object>> DeleteAsync(Discount entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Kampanya bilgisi başarıyla silindi.");
     }

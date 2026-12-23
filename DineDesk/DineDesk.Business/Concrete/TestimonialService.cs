@@ -17,7 +17,7 @@ public class TestimonialService(ITestimonialRepository _repository, IUnitOfWork 
 
     public async Task<BaseResult<object>> DeleteAsync(Testimonial entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Hizmet bilgisi başarıyla silindi.");
     }

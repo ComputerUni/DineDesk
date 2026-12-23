@@ -17,7 +17,7 @@ public class SocialMediaService(ISocialMediaRepository _repository, IUnitOfWork 
 
     public async Task<BaseResult<object>> DeleteAsync(SocialMedia entity)
     {
-        _repository.Update(entity);
+        _repository.Delete(entity);
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Sosyal medya bilgisi başarıyla silindi.");
     }
