@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("675a7915-d008-4fab-9afc-2a52e1af01c0")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8607951420e3db40c4819c3bbc09117fb3afbf8e")]
 [assembly: System.Reflection.AssemblyProductAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DineDesk.WebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,13 @@
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\bin\Debug\net10.0\DineDesk.DTO.deps.json
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\bin\Debug\net10.0\DineDesk.DTO.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\bin\Debug\net10.0\DineDesk.DTO.pdb
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.AssemblyInfoInputs.cache
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.AssemblyInfo.cs
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.csproj.CoreCompileInputs.cache
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.sourcelink.json
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\refint\DineDesk.DTO.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.pdb
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\ref\DineDesk.DTO.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.F421748D.Up2Date

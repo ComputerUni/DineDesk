@@ -1,0 +1,46 @@
+﻿using DineDesk.Entity.Common;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
+
+namespace DineDesk.DataAccess.Interceptors;
+
+public class AuditSaveChangesInterceptor : SaveChangesInterceptor
+{
+    public override ValueTask<InterceptionResult<int>> SavingChangesAsync(DbContextEventData eventData, InterceptionResult<int> result, CancellationToken cancellationToken = default)
+    {
+        foreach (var entry in eventData.Context.ChangeTracker.Entries())
+        {
+            if (entry.Entity is not BaseEntity baseEntity)
+            {
+                continue;
+            }
+
+            if (entry.State is not EntityState.Added and not EntityState.Modified and not EntityState.Deleted)
+            {
+                continue;
+            }
+
+            if (entry.State is EntityState.Added)
+            {
+                eventData.Context.Entry(baseEntity).Property(x => x.CreatedAt).CurrentValue = DateTime.UtcNow;
+                eventData.Context.Entry(baseEntity).Property(x => x.UpdatedAt).IsModified = false;
+            }
+
+            if (entry.State is EntityState.Modified)
+            {
+                eventData.Context.Entry(baseEntity).Property(x => x.UpdatedAt).CurrentValue = DateTime.UtcNow;
+                eventData.Context.Entry(baseEntity).Property(x => x.CreatedAt).IsModified = false;
+            }
+
+            if (entry.State is EntityState.Deleted)
+            {
+                entry.State = EntityState.Deleted;
+                ((BaseEntity)entry.Entity).IsDeleted = true;
+                eventData.Context.Entry(baseEntity).Property(x => x.CreatedAt).IsModified = false;
+                eventData.Context.Entry(baseEntity).Property(x => x.UpdatedAt).CurrentValue = DateTime.UtcNow;
+            }
+        }
+
+        return base.SavingChangesAsync(eventData, result, cancellationToken);
+    }
+}
