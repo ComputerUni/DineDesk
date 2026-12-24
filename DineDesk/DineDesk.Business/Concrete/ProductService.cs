@@ -38,6 +38,12 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
         return BaseResult<Product>.Success(value);
     }
 
+    public async Task<BaseResult<List<Product>>> GetProductsWithCategories()
+    {
+        var products = await _repository.GetProductsWithCategories();
+        return BaseResult<List<Product>>.Success(products);
+    }
+
     public async Task<BaseResult<object>> UpdateAsync(Product entity)
     {
         var product = await _repository.GetByIdAsync(entity.Id);

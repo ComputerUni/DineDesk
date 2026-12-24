@@ -6,7 +6,7 @@ namespace DineDesk.DataAccess.Repositories.GenericRepositories;
 
 public class GenericRepository<TEntity>(DineDeskContext _context) : IRepository<TEntity> where TEntity : BaseEntity
 {
-    private readonly DbSet<TEntity> _table = _context.Set<TEntity>();
+    protected readonly DbSet<TEntity> _table = _context.Set<TEntity>();
 
     public async Task CreateAsync(TEntity entity)
     {

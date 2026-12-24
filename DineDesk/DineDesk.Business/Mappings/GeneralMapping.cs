@@ -49,6 +49,7 @@ public class GeneralMapping : Profile
         CreateMap<Product, UpdateProductDto>().ReverseMap();
         CreateMap<Product, ResultProductDto>().ReverseMap();
         CreateMap<Product, GetProductByIdDto>().ReverseMap();
+        CreateMap<Product, ResultProductWithCategoryDto>().ForMember(dest => dest.CategoryName, opt => opt.MapFrom(src => src.Category.Name)).ReverseMap();
 
         CreateMap<SocialMedia, CreateSocialMediaDto>().ReverseMap();
         CreateMap<SocialMedia, UpdateSocialMediaDto>().ReverseMap();

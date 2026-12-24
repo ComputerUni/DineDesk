@@ -34,6 +34,18 @@ namespace DineDesk.WebApi.Controllers
             return Ok(mappedValue);
         }
 
+        [HttpGet("ProductListWithCategory")]
+        public async Task<IActionResult> ProductListWithCategory()
+        {
+            var result = await _service.GetProductsWithCategories();
+            if (!result.IsSuccessful)
+            {
+                return BadRequest(result);
+            }
+            var mappedValues = _mapper.Map<List<ResultProductWithCategoryDto>>(result.Data);
+            return Ok(mappedValues);
+        }
+
         [HttpPost]
         public async Task<IActionResult> CreateProduct(CreateProductDto dto)
         {
