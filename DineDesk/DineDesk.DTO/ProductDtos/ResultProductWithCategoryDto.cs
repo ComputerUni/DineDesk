@@ -1,6 +1,8 @@
-﻿namespace DineDesk.DTO.ProductDtos
+﻿using DineDesk.DTO.Common;
+
+namespace DineDesk.DTO.ProductDtos
 {
-    public class ResultProductWithCategoryDto
+    public class ResultProductWithCategoryDto : BaseDto
     {
         public string Name { get; set; }
         public string Description { get; set; }

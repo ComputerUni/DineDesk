@@ -1,0 +1,74 @@
+﻿@model CreateProductDto
+
+@{
+    ViewData["Title"] = "Yeni Ürün Girişi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Ürün İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <div class="card-title mb-0">Yeni Ürün Girişi</div>
+                            <a href="/Product/Index" class="btn btn-outline-secondary btn-sm">
+                                <i class="la la-arrow-left"></i> Listeye Dön
+                            </a>
+                        </div>
+                        <div class="card-body">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                            <div class="form-group">
+                                <label asp-for="Name">Ürün Adını Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Name" placeholder="Örn: Izgara Köfte, Adana Kebap, Ayran" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="CategoryId">Kategori Seçiniz</label>
+                                <select class="form-control" asp-for="CategoryId" asp-items="@ViewBag.Categories">
+                                    <option value="">-- Kategori Seçiniz --</option>
+                                </select>
+                                <span asp-validation-for="CategoryId" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Price">Ürün Fiyatı (₺)</label>
+                                <input type="number" step="0.01" class="form-control" asp-for="Price" placeholder="Örn: 250.00" />
+                                <span asp-validation-for="Price" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="ImageUrl">Ürün Görsel URL</label>
+                                <input type="text" class="form-control" asp-for="ImageUrl" placeholder="https://..." />
+                                <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Description">Ürün Açıklaması</label>
+                                <textarea class="form-control" rows="3" asp-for="Description" placeholder="Ürün içeriği veya porsiyon bilgisi giriniz..."></textarea>
+                                <span asp-validation-for="Description" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Status">Ürün Durumu</label>
+                                <select class="form-control" asp-for="Status">
+                                    <option value="true" selected>Aktif</option>
+                                    <option value="false">Pasif</option>
+                                </select>
+                                <span asp-validation-for="Status" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-primary">Ürünü Ekle</button>
+                            <a href="/Product/Index" class="btn btn-danger">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

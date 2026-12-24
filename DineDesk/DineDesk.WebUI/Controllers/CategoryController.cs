@@ -44,5 +44,55 @@ namespace DineDesk.WebUI.Controllers
 
             return View(dto);
         }
+
+        public async Task<IActionResult> DeleteCategory(int id)
+        {
+            var client = _httpClientFactory.CreateClient("DineDeskApi");
+            var responseMessage = await client.DeleteAsync($"Categories/{id}");
+            if(responseMessage.IsSuccessStatusCode)
+            {
+                return RedirectToAction(nameof(Index));
+            }
+
+            var errorContent = await responseMessage.Content.ReadAsStringAsync();
+            ModelState.AddApiErrors(errorContent);
+
+            return View();
+        }
+
+        public async Task<IActionResult> UpdateCategory(int id)
+        {
+            var client = _httpClientFactory.CreateClient("DineDeskApi");
+            var responseMessage = await client.GetAsync($"Categories/{id}");
+            if(responseMessage.IsSuccessStatusCode)
+            {
+                var jsonData = await responseMessage.Content.ReadAsStringAsync();
+                var values = JsonConvert.DeserializeObject<UpdateCategoryDto>(jsonData);
+                return View(values);
+            }
+
+            var errorContent = await responseMessage.Content.ReadAsStringAsync();
+            ModelState.AddApiErrors(errorContent);
+
+            return View();
+        }
+
+        [HttpPost]
+        public async Task<IActionResult> UpdateCategory(UpdateCategoryDto dto)
+        {
+            var client = _httpClientFactory.CreateClient("DineDeskApi");
+            var jsonData = JsonConvert.SerializeObject(dto);
+            var stringContent = new StringContent(jsonData, Encoding.UTF8, "application/json");
+            var responseMessage = await client.PutAsync("Categories", stringContent);
+            if (responseMessage.IsSuccessStatusCode)
+            {
+                return RedirectToAction(nameof(Index));
+            }
+
+            var errorContent = await responseMessage.Content.ReadAsStringAsync();
+            ModelState.AddApiErrors(errorContent);
+
+            return View(dto);
+        }
     }
 }
