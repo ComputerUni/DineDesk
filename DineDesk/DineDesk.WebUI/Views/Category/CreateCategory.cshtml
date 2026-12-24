@@ -1,0 +1,47 @@
+﻿@model CreateCategoryDto
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Kategori İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <div class="card-title mb-0">Yeni Kategori Girişi</div>
+                            <a href="/Category/Index" class="btn btn-outline-secondary btn-sm">
+                                <i class="la la-arrow-left"></i> Listeye Dön
+                            </a>
+                        </div>
+                        <div class="card-body">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                            <div class="form-group">
+                                <label asp-for="Name">Kategori Adını Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Name" placeholder="Örn: Ana Yemekler, İçecekler, Tatlılar" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+                            <div class="form-group">
+                                <label asp-for="Status">Kategori Durumu</label>
+                                <select class="form-control" asp-for="Status">
+                                    <option value="true" selected>Aktif</option>
+                                    <option value="false">Pasif</option>
+                                </select>
+                                <span asp-validation-for="Status" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-primary">Kategoriyi Ekle</button>
+                            <a href="/Category/Index" class="btn btn-danger">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

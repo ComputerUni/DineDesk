@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Yeni Profil",
+    "Projects": [
+      {
+        "Path": "DineDesk.WebApi\\DineDesk.WebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DineDesk.WebUI\\DineDesk.WebUI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
