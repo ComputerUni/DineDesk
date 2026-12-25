@@ -1,0 +1,79 @@
+﻿@model List<ResultBookingDto>
+
+@{
+    ViewData["Title"] = "Rezervasyon Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Rezervasyon İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div class="card-title mb-0">Rezervasyon Listesi</div>
+                        <a href="/Booking/CreateBooking" class="btn btn-outline-primary btn-sm">
+                            <i class="la la-plus"></i> Yeni Rezervasyon Girişi
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Rezervasyon ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
+                        </div>
+
+                        @if (Model == null || !Model.Any())
+                        {
+                            <div class="alert alert-warning mt-3" role="alert">
+                                Henüz kayıtlı bir rezervasyon bulunmamaktadır. Sağ üstteki <strong>Yeni Rezervasyon Girişi</strong> butonundan ekleyebilirsiniz.
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Ad Soyad</th>
+                                            <th scope="col">Telefon</th>
+                                            <th scope="col">E-Posta</th>
+                                            <th scope="col">Kişi Sayısı</th>
+                                            <th scope="col">Rezervasyon Tarihi</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            count++;
+                                            <tr>
+                                                <td>@count</td>
+                                                <td><strong>@item.Name</strong></td>
+                                                <td>@item.Phone</td>
+                                                <td>@item.Mail</td>
+                                                <td>
+                                                    <span class="badge badge-info">@item.Person Kişi</span>
+                                                </td>
+                                                <td>@item.Date.ToString("dd.MM.yyyy HH:mm")</td>
+                                                <td>
+                                                    <a href="/Booking/DeleteBooking/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                                        <i class="la la-trash"></i> Sil
+                                                    </a>
+                                                    <a href="/Booking/UpdateBooking/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
+                                                        <i class="la la-edit"></i> Güncelle
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

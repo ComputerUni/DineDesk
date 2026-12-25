@@ -1,0 +1,91 @@
+﻿@model List<ResultContactDto>
+
+@{
+    ViewData["Title"] = "İletişim Bilgileri Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">İletişim İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div class="card-title mb-0">İletişim Bilgileri Listesi</div>
+                        <a href="/Contact/CreateContact" class="btn btn-outline-primary btn-sm">
+                            <i class="la la-plus"></i> Yeni İletişim Bilgisi Girişi
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            İletişim ve çalışma saatleri ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
+                        </div>
+
+                        @if (Model == null || !Model.Any())
+                        {
+                            <div class="alert alert-warning mt-3" role="alert">
+                                Henüz kayıtlı bir iletişim bilgisi bulunmamaktadır. Sağ üstteki <strong>Yeni İletişim Bilgisi Girişi</strong> butonundan ekleyebilirsiniz.
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Konum / Adres</th>
+                                            <th scope="col">Telefon</th>
+                                            <th scope="col">E-Posta</th>
+                                            <th scope="col">Açık Günler</th>
+                                            <th scope="col">Çalışma Saatleri</th>
+                                            <th scope="col">Alt Açıklama</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            count++;
+                                            <tr>
+                                                <td>@count</td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.Location))
+                                                    {
+                                                        @(item.Location.Length > 40 ? item.Location.Substring(0, 40) + "..." : item.Location)
+                                                    }
+                                                </td>
+                                                <td>@item.Phone</td>
+                                                <td>@item.Email</td>
+                                                <td>
+                                                    <span class="badge badge-info">@item.OpenDays</span>
+                                                </td>
+                                                <td>@item.OpenHours</td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.FooterDescription))
+                                                    {
+                                                        @(item.FooterDescription.Length > 45 ? item.FooterDescription.Substring(0, 45) + "..." : item.FooterDescription)
+                                                    }
+                                                </td>
+                                                <td>
+                                                    <a href="/Contact/DeleteContact/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                                        <i class="la la-trash"></i> Sil
+                                                    </a>
+                                                    <a href="/Contact/UpdateContact/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
+                                                        <i class="la la-edit"></i> Güncelle
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

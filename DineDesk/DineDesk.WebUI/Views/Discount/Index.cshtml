@@ -1,0 +1,91 @@
+﻿@model List<ResultDiscountDto>
+
+@{
+    ViewData["Title"] = "İndirimler Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Günün İndirimleri İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div class="card-title mb-0">Günün İndirimleri Listesi</div>
+                        <a href="/Discount/CreateDiscount" class="btn btn-outline-primary btn-sm">
+                            <i class="la la-plus"></i> Yeni İndirimli Ürün Girişi
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Günün indirimli ürünleri ve kampanyaları ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
+                        </div>
+
+                        @if (Model == null || !Model.Any())
+                        {
+                            <div class="alert alert-warning mt-3" role="alert">
+                                Henüz kayıtlı bir indirim bilgisi bulunmamaktadır. Sağ üstteki <strong>Yeni İndirimli Ürün Girişi</strong> butonundan ekleyebilirsiniz.
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Görsel</th>
+                                            <th scope="col">Başlık / Ürün</th>
+                                            <th scope="col">İndirim Oranı</th>
+                                            <th scope="col">Açıklama</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            count++;
+                                            <tr>
+                                                <td>@count</td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.ImageUrl))
+                                                    {
+                                                        <img src="@item.ImageUrl" alt="@item.Title" style="width: 55px; height: 45px; object-fit: cover; border-radius: 6px;" />
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge badge-light">Görsel Yok</span>
+                                                    }
+                                                </td>
+                                                <td><strong>@item.Title</strong></td>
+                                                <td>
+                                                    <span class="badge badge-success">%@item.Amount</span>
+                                                </td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.Description))
+                                                    {
+                                                        @(item.Description.Length > 75 ? item.Description.Substring(0, 75) + "..." : item.Description)
+                                                    }
+                                                </td>
+                                                <td>
+                                                    <a href="/Discount/DeleteDiscount/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                                        <i class="la la-trash"></i> Sil
+                                                    </a>
+                                                    <a href="/Discount/UpdateDiscount/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
+                                                        <i class="la la-edit"></i> Güncelle
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

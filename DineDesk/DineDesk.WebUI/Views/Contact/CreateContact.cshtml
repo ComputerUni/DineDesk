@@ -1,0 +1,69 @@
+﻿@model CreateContactDto
+
+@{
+    ViewData["Title"] = "Yeni İletişim Bilgisi Girişi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">İletişim İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <div class="card-title mb-0">Yeni İletişim Bilgisi Girişi</div>
+                            <a href="/Contact/Index" class="btn btn-outline-secondary btn-sm">
+                                <i class="la la-arrow-left"></i> Listeye Dön
+                            </a>
+                        </div>
+                        <div class="card-body">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                            <div class="form-group">
+                                <label asp-for="Location">Konum / Adres Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Location" placeholder="Örn: Ziyapaşa Bulvarı No: 42, Seyhan / Adana" />
+                                <span asp-validation-for="Location" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Phone">Telefon Numarası Giriniz</label>
+                                <input type="tel" class="form-control" asp-for="Phone" placeholder="Örn: +90 (322) 123 45 67" />
+                                <span asp-validation-for="Phone" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Email">E-Posta Adresi Giriniz</label>
+                                <input type="email" class="form-control" asp-for="Email" placeholder="Örn: info@dinedesk.com" />
+                                <span asp-validation-for="Email" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="OpenDays">Açık Günler</label>
+                                <input type="text" class="form-control" asp-for="OpenDays" placeholder="Örn: Pazartesi - Pazar (Her Gün)" />
+                                <span asp-validation-for="OpenDays" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="OpenHours">Çalışma Saatleri</label>
+                                <input type="text" class="form-control" asp-for="OpenHours" placeholder="Örn: 10:00 - 23:00" />
+                                <span asp-validation-for="OpenHours" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="FooterDescription">Alt Kısım (Footer) Açıklaması</label>
+                                <textarea class="form-control" rows="4" asp-for="FooterDescription" placeholder="Sitenin alt kısmında görünecek kısa tanıtım açıklamasını giriniz..."></textarea>
+                                <span asp-validation-for="FooterDescription" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-primary">İletişim Bilgisini Ekle</button>
+                            <a href="/Contact/Index" class="btn btn-danger">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

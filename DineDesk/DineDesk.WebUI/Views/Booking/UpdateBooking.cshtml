@@ -1,0 +1,64 @@
+﻿@model UpdateBookingDto
+
+@{
+    ViewData["Title"] = "Rezervasyon Güncelleme";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Rezervasyon İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <input type="hidden" asp-for="Id" />
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <div class="card-title mb-0">Rezervasyon Güncelleme</div>
+                            <a href="/Booking/Index" class="btn btn-outline-secondary btn-sm">
+                                <i class="la la-arrow-left"></i> Listeye Dön
+                            </a>
+                        </div>
+                        <div class="card-body">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                            <div class="form-group">
+                                <label asp-for="Name">Ad Soyad Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Name" placeholder="Örn: Ahmet Yılmaz" />
+                                <span asp-validation-for="Name" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Phone">Telefon Numarası Giriniz</label>
+                                <input type="tel" class="form-control" asp-for="Phone" placeholder="Örn: 0555 123 45 67" />
+                                <span asp-validation-for="Phone" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Mail">E-Posta Adresi Giriniz</label>
+                                <input type="email" class="form-control" asp-for="Mail" placeholder="Örn: ahmet@example.com" />
+                                <span asp-validation-for="Mail" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Person">Kişi Sayısı</label>
+                                <input type="number" min="1" class="form-control" asp-for="Person" placeholder="Örn: 4" />
+                                <span asp-validation-for="Person" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Date">Rezervasyon Tarihi ve Saati</label>
+                                <input type="datetime-local" class="form-control" asp-for="Date" asp-format="{0:yyyy-MM-ddTHH:mm}" />
+                                <span asp-validation-for="Date" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-success">Rezervasyonu Güncelle</button>
+                            <a href="/Booking/Index" class="btn btn-danger">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
