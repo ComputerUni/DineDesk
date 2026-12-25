@@ -3,56 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\discount\\updatediscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\discount\\updatediscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\testimonial\\updatetestimonial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\testimonial\\updatetestimonial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\controllers\\testimonialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\controllers\\testimonialcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\discount\\creatediscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\discount\\creatediscount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\testimonial\\createtestimonial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\testimonial\\createtestimonial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\discount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\discount\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\testimonial\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\testimonial\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\discountdtos\\updatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\discountdtos\\updatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\dtos\\discountdtos\\updatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\dtos\\discountdtos\\updatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\dtos\\discountdtos\\creatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\dtos\\discountdtos\\creatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\discountdtos\\resultdiscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\discountdtos\\resultdiscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\dtos\\discountdtos\\resultdiscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\dtos\\discountdtos\\resultdiscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\discountdtos\\creatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\discountdtos\\creatediscountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\shared\\components\\_layoutsidebar\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\shared\\components\\_layoutsidebar\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -87,28 +55,28 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "UpdateDiscount.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Discount\\UpdateDiscount.cshtml",
-              "ViewState": "AgIAABYAAAAAAAAAAAAuwCMAAAAAAAAAAAAAAA==",
+              "Title": "UpdateTestimonial.cshtml",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\UpdateTestimonial.cshtml",
+              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Testimonial\\UpdateTestimonial.cshtml",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\UpdateTestimonial.cshtml",
+              "RelativeToolTip": "DineDesk.WebUI\\Views\\Testimonial\\UpdateTestimonial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-25T15:54:36.44Z",
+              "WhenOpened": "2026-12-25T16:52:12.863Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "CreateDiscount.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Discount\\CreateDiscount.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABfAAAAAAAAAA==",
+              "Title": "CreateTestimonial.cshtml",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\CreateTestimonial.cshtml",
+              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Testimonial\\CreateTestimonial.cshtml",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\CreateTestimonial.cshtml",
+              "RelativeToolTip": "DineDesk.WebUI\\Views\\Testimonial\\CreateTestimonial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-25T15:54:20.999Z",
+              "WhenOpened": "2026-12-25T16:51:55.198Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -120,9 +88,9 @@
               "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\_ViewImports.cshtml",
               "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\_ViewImports.cshtml",
               "RelativeToolTip": "DineDesk.WebUI\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-25T15:54:05.522Z",
+              "WhenOpened": "2026-12-25T16:51:40.654Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -130,125 +98,27 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\Index.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Discount\\Index.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Discount\\Index.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Discount\\Index.cshtml",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAACoAAABJAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\Index.cshtml",
+              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Testimonial\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Testimonial\\Index.cshtml",
+              "RelativeToolTip": "DineDesk.WebUI\\Views\\Testimonial\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-25T15:53:49.511Z",
+              "WhenOpened": "2026-12-25T16:51:26.478Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "DiscountController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\DiscountController.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Controllers\\DiscountController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\DiscountController.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\Controllers\\DiscountController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAwwD4AAAA3AAAAAAAAAA==",
+              "Title": "TestimonialController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\TestimonialController.cs",
+              "RelativeDocumentMoniker": "DineDesk.WebUI\\Controllers\\TestimonialController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\TestimonialController.cs",
+              "RelativeToolTip": "DineDesk.WebUI\\Controllers\\TestimonialController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwD4AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:50:44.893Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UpdateDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\UpdateDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.DTO\\DiscountDtos\\UpdateDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\UpdateDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.DTO\\DiscountDtos\\UpdateDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:50:08.099Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CreateDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\CreateDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.DTO\\DiscountDtos\\CreateDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\CreateDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.DTO\\DiscountDtos\\CreateDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:49:55.696Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ResultDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\ResultDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.DTO\\DiscountDtos\\ResultDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\DiscountDtos\\ResultDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.DTO\\DiscountDtos\\ResultDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:49:46.68Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "ResultDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\ResultDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Dtos\\DiscountDtos\\ResultDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\ResultDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\Dtos\\DiscountDtos\\ResultDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:49:30.461Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "UpdateDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\UpdateDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Dtos\\DiscountDtos\\UpdateDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\UpdateDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\Dtos\\DiscountDtos\\UpdateDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:49:21.779Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "CreateDiscountDto.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\CreateDiscountDto.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Dtos\\DiscountDtos\\CreateDiscountDto.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Dtos\\DiscountDtos\\CreateDiscountDto.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\Dtos\\DiscountDtos\\CreateDiscountDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:49:12.367Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_LayoutSidebar\\Default.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Shared\\Components\\_LayoutSidebar\\Default.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_LayoutSidebar\\Default.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Shared\\Components\\_LayoutSidebar\\Default.cshtml",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHQAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-25T15:40:39.154Z",
+              "WhenOpened": "2026-12-25T16:48:35.228Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
@@ -256,26 +126,6 @@
         },
         {
           "DockedWidth": 605,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Controllers\\CategoryController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAAEkAAAAAAAAAAAAcwF8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-25T15:50:52.828Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 592,
           "SelectedChildIndex": -1,
           "Children": [
             {

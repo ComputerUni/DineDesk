@@ -1,0 +1,100 @@
+﻿@model List<ResultTestimonialDto>
+
+@{
+    ViewData["Title"] = "Müşteri Yorumları Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Müşteri Yorumları İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div class="card-title mb-0">Müşteri Yorumları Listesi</div>
+                        <a href="/Testimonial/CreateTestimonial" class="btn btn-outline-primary btn-sm">
+                            <i class="la la-plus"></i> Yeni Müşteri Yorumu Girişi
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Müşteri yorumları ve referanslar ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
+                        </div>
+
+                        @if (Model == null || !Model.Any())
+                        {
+                            <div class="alert alert-warning mt-3" role="alert">
+                                Henüz kayıtlı bir müşteri yorumu bulunmamaktadır. Sağ üstteki <strong>Yeni Müşteri Yorumu Girişi</strong> butonundan ekleyebilirsiniz.
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Görsel</th>
+                                            <th scope="col">Ad Soyad</th>
+                                            <th scope="col">Ünvan</th>
+                                            <th scope="col">Yorum</th>
+                                            <th scope="col">Durum</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            count++;
+                                            <tr>
+                                                <td>@count</td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.ImageUrl))
+                                                    {
+                                                        <img src="@item.ImageUrl" alt="@item.Name" style="width: 45px; height: 45px; object-fit: cover; border-radius: 50%;" />
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge badge-light">Görsel Yok</span>
+                                                    }
+                                                </td>
+                                                <td><strong>@item.Name</strong></td>
+                                                <td>@item.Title</td>
+                                                <td>
+                                                    @if (!string.IsNullOrWhiteSpace(item.Comment))
+                                                    {
+                                                        @(item.Comment.Length > 70 ? item.Comment.Substring(0, 70) + "..." : item.Comment)
+                                                    }
+                                                </td>
+                                                <td>
+                                                    @if (item.Status == true)
+                                                    {
+                                                        <span class="badge badge-success">Aktif</span>
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge badge-danger">Pasif</span>
+                                                    }
+                                                </td>
+                                                <td>
+                                                    <a href="/Testimonial/DeleteTestimonial/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                                        <i class="la la-trash"></i> Sil
+                                                    </a>
+                                                    <a href="/Testimonial/UpdateTestimonial/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
+                                                        <i class="la la-edit"></i> Güncelle
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,51 @@
+﻿@model CreateSocialMediaDto
+
+@{
+    ViewData["Title"] = "Yeni Sosyal Medya Girişi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Sosyal Medya İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <div class="card">
+                        <div class="card-header d-flex justify-content-between align-items-center">
+                            <div class="card-title mb-0">Yeni Sosyal Medya Girişi</div>
+                            <a href="/SocialMedia/Index" class="btn btn-outline-secondary btn-sm">
+                                <i class="la la-arrow-left"></i> Listeye Dön
+                            </a>
+                        </div>
+                        <div class="card-body">
+                            <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                            <div class="form-group">
+                                <label asp-for="Title">Platform Başlığı Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Title" placeholder="Örn: Instagram, Facebook, X (Twitter), YouTube" />
+                                <span asp-validation-for="Title" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Url">Hesap Bağlantısı (URL) Giriniz</label>
+                                <input type="url" class="form-control" asp-for="Url" placeholder="Örn: https://www.instagram.com/dinedesk" />
+                                <span asp-validation-for="Url" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Icon">İkon Sınıfı Giriniz</label>
+                                <input type="text" class="form-control" asp-for="Icon" placeholder="Örn: fa fa-instagram veya la la-instagram" />
+                                <span asp-validation-for="Icon" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-primary">Sosyal Medya Ekle</button>
+                            <a href="/SocialMedia/Index" class="btn btn-danger">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
