@@ -38,6 +38,11 @@ public class CategoryService(ICategoryRepository _repository, IUnitOfWork _unitO
         return BaseResult<Category>.Success(value);
     }
 
+    public async Task<int> GetCategoryCountAsync()
+    {
+        return await _repository.CategoryCount();
+    }
+
     public async Task<BaseResult<object>> UpdateAsync(Category entity)
     {
         var category = await _repository.GetByIdAsync(entity.Id);

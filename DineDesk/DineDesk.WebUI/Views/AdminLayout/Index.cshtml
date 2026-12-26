@@ -18,6 +18,7 @@
         </div>
     </div>
     @await Component.InvokeAsync("_LayoutScript")
+    @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
 
