@@ -793,6 +793,42 @@
         }
       }
     },
+    "/api/Orders/TotalOrder": {
+      "get": {
+        "tags": [
+          "Orders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Orders/ActiveOrder": {
+      "get": {
+        "tags": [
+          "Orders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Orders/LastOrder": {
+      "get": {
+        "tags": [
+          "Orders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Products": {
       "get": {
         "tags": [
@@ -1868,6 +1904,9 @@
     },
     {
       "name": "Features"
+    },
+    {
+      "name": "Orders"
     },
     {
       "name": "Products"

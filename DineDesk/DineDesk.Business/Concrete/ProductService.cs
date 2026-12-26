@@ -90,4 +90,5 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
     {
         return await _repository.AverageHamburgerPrice();
     }
+
 }

@@ -22,6 +22,11 @@ public class OrderService(IOrderRepository _repository, IUnitOfWork _unitOfWork)
         return BaseResult<object>.Success("Sipariş bilgisi başarıyla silindi.");
     }
 
+    public async Task<int> GetActiveOrderCount()
+    {
+        return await _repository.ActiveOrderCount();
+    }
+
     public async Task<BaseResult<List<Order>>> GetAllAsync()
     {
         var values = await _repository.GetAllAsync();
@@ -37,6 +42,16 @@ public class OrderService(IOrderRepository _repository, IUnitOfWork _unitOfWork)
         }
 
         return BaseResult<Order>.Success(value);
+    }
+
+    public async Task<decimal> GetLastOrderPrice()
+    {
+        return await _repository.LastOrderPrice();
+    }
+
+    public async Task<int> GetTotalOrderCount()
+    {
+        return await _repository.TotalOrderCount();
     }
 
     public async Task<BaseResult<object>> UpdateAsync(Order entity)

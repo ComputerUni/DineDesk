@@ -474,6 +474,36 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "GetActiveOrderCount",
+    "RelativePath": "api/Orders/ActiveOrder",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "GetLastOrderPrice",
+    "RelativePath": "api/Orders/LastOrder",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "GetTotalOrderCount",
+    "RelativePath": "api/Orders/TotalOrder",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
     "Method": "ProductList",
     "RelativePath": "api/Products",
