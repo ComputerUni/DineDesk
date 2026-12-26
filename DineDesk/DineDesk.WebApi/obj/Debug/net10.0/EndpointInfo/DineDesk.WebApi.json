@@ -1294,13 +1294,22 @@
         "type": "object",
         "properties": {
           "title": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "description": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "imageUrl": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           }
         }
       },
@@ -1355,13 +1364,22 @@
         "type": "object",
         "properties": {
           "title": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "url": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "icon": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           }
         }
       },
@@ -1369,19 +1387,34 @@
         "type": "object",
         "properties": {
           "name": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "title": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "comment": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "imageUrl": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "status": {
-            "type": "boolean"
+            "type": [
+              "null",
+              "boolean"
+            ]
           }
         }
       },
@@ -1548,13 +1581,22 @@
         "type": "object",
         "properties": {
           "title": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "description": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "imageUrl": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "id": {
             "pattern": "^-?(?:0|[1-9]\\d*)$",
@@ -1647,19 +1689,34 @@
         "type": "object",
         "properties": {
           "name": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "title": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "comment": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "imageUrl": {
-            "type": "string"
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "status": {
-            "type": "boolean"
+            "type": [
+              "null",
+              "boolean"
+            ]
           },
           "id": {
             "pattern": "^-?(?:0|[1-9]\\d*)$",

@@ -1,6 +1,7 @@
 using DineDesk.Business.Extensions;
 using DineDesk.DataAccess.Extensions;
 using DineDesk.WebApi.Extensions;
+using DineDesk.WebApi.Hubs;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -23,10 +24,14 @@ if (app.Environment.IsDevelopment())
     app.MapScalarApiReference();
 }
 
+app.UseCors("CorsPolicy");
+
 app.UseHttpsRedirection();
 
 app.UseAuthorization();
 
 app.MapControllers();
+
+app.MapHub<DineDeskHub>("/dinedeskhub");
 
 app.Run();

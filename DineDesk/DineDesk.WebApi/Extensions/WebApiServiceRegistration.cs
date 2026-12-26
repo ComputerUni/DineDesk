@@ -13,7 +13,18 @@ namespace DineDesk.WebApi.Extensions
                 options.Filters.Add<ValidationFilter>();
             });
 
+            services.AddCors(opt =>
+            {
+                opt.AddPolicy("CorsPolicy", services =>
+                {
+                    services.AllowAnyHeader()
+                    .AllowAnyMethod()
+                    .SetIsOriginAllowed((host) => true)
+                    .AllowCredentials();
+                });
+            });
 
+            services.AddSignalR();
         }
     }
 }

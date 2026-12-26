@@ -61,6 +61,8 @@ wwwroot\lib\jquery\dist\jquery.slim.js
 wwwroot\lib\jquery\dist\jquery.slim.min.js
 wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
+wwwroot\lib\microsoft\signalr\dist\browser\signalr.js
+wwwroot\lib\microsoft\signalr\dist\browser\signalr.min.js
 wwwroot\Ready-Bootstrap-Dashboard-master\assets\css\bootstrap.min.css
 wwwroot\Ready-Bootstrap-Dashboard-master\assets\css\demo.css
 wwwroot\Ready-Bootstrap-Dashboard-master\assets\css\ready.css
@@ -239,3 +241,5 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\README.md
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\tables.html
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\typography.html
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\microsoft\signalr\dist\browser\signalr.js
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\microsoft\signalr\dist\browser\signalr.min.js
