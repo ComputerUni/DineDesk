@@ -475,6 +475,32 @@
   },
   {
     "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "OrderList",
+    "RelativePath": "api/Orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "GetOrderDetailsByOrderId",
+    "RelativePath": "api/Orders/{id}/details",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
     "Method": "GetActiveOrderCount",
     "RelativePath": "api/Orders/ActiveOrder",
     "HttpMethod": "GET",

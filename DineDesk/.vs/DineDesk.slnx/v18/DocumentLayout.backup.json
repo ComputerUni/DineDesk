@@ -3,28 +3,44 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\validations\\expense\\updateexpensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\validations\\expense\\updateexpensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\concrete\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\concrete\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\validations\\expense\\createexpensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\validations\\expense\\createexpensevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\abstract\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\abstract\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\expensedtos\\createexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\expensedtos\\createexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\abstract\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\abstract\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\extensions\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\extensions\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\orderrepositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\orderrepositories\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\concrete\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\concrete\\expenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\concrete\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\concrete\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\concrete\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\concrete\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\expenserepositories\\iexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\expenserepositories\\iexpenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\abstract\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\abstract\\iexpenseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\extensions\\dataaccessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\extensions\\dataaccessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\expenserepositories\\expenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\expenserepositories\\expenserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\orderrepositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,6 +49,30 @@
     {
       "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\productrepositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\productrepositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\expensedtos\\resultexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\expensedtos\\resultexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\featurerepositories\\featurerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\featurerepositories\\featurerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dataaccess\\repositories\\productrepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19F1BA7D-4332-CDC1-DBBD-8B35BAE8457D}|DineDesk.DataAccess\\DineDesk.DataAccess.csproj|solutionrelative:dinedesk.dataaccess\\repositories\\productrepositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\mappings\\generalmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\mappings\\generalmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\expensedtos\\getexpensebyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\expensedtos\\getexpensebyiddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.dto\\expensedtos\\updateexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DBEF656-448E-57BE-DA19-F9B0A232215A}|DineDesk.DTO\\DineDesk.DTO.csproj|solutionrelative:dinedesk.dto\\expensedtos\\updateexpensedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +82,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 602,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,85 +106,183 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\ProductService.cs",
-              "RelativeDocumentMoniker": "DineDesk.Business\\Concrete\\ProductService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\ProductService.cs",
-              "RelativeToolTip": "DineDesk.Business\\Concrete\\ProductService.cs",
-              "ViewState": "AgIAAEIAAAAAAAAAAAA3wFwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UpdateExpenseValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Validations\\Expense\\UpdateExpenseValidator.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Validations\\Expense\\UpdateExpenseValidator.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Validations\\Expense\\UpdateExpenseValidator.cs",
+              "RelativeToolTip": "DineDesk.Business\\Validations\\Expense\\UpdateExpenseValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T16:01:50.007Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IProductService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IProductService.cs",
-              "RelativeDocumentMoniker": "DineDesk.Business\\Abstract\\IProductService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IProductService.cs",
-              "RelativeToolTip": "DineDesk.Business\\Abstract\\IProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T16:01:36.933Z",
+              "WhenOpened": "2026-12-26T18:28:44.632Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "OrderService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\OrderService.cs",
-              "RelativeDocumentMoniker": "DineDesk.Business\\Concrete\\OrderService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\OrderService.cs",
-              "RelativeToolTip": "DineDesk.Business\\Concrete\\OrderService.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAwwC4AAAAwAAAAAAAAAA==",
+              "Title": "CreateExpenseValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Validations\\Expense\\CreateExpenseValidator.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Validations\\Expense\\CreateExpenseValidator.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Validations\\Expense\\CreateExpenseValidator.cs",
+              "RelativeToolTip": "DineDesk.Business\\Validations\\Expense\\CreateExpenseValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:49:36.638Z",
+              "WhenOpened": "2026-12-26T18:28:16.086Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IOrderService.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IOrderService.cs",
-              "RelativeDocumentMoniker": "DineDesk.Business\\Abstract\\IOrderService.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IOrderService.cs",
-              "RelativeToolTip": "DineDesk.Business\\Abstract\\IOrderService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "BusinessServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "RelativeToolTip": "DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:49:26.255Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
-              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
-              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:48:43.652Z",
+              "WhenOpened": "2026-12-26T18:27:31.843Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "IOrderRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\IOrderRepository.cs",
-              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\IOrderRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\IOrderRepository.cs",
-              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\IOrderRepository.cs",
+              "Title": "ExpenseService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\ExpenseService.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Concrete\\ExpenseService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\ExpenseService.cs",
+              "RelativeToolTip": "DineDesk.Business\\Concrete\\ExpenseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:21:39.456Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IExpenseService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IExpenseService.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Abstract\\IExpenseService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IExpenseService.cs",
+              "RelativeToolTip": "DineDesk.Business\\Abstract\\IExpenseService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:48:02.246Z",
+              "WhenOpened": "2026-12-26T18:20:48.877Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataAccessServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Extensions\\DataAccessServiceRegistration.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Extensions\\DataAccessServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Extensions\\DataAccessServiceRegistration.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Extensions\\DataAccessServiceRegistration.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAQwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:20:23.712Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\IProductRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:13:00.524Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FeatureRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\FeatureRepositories\\FeatureRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\FeatureRepositories\\FeatureRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\FeatureRepositories\\FeatureRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\FeatureRepositories\\FeatureRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:12:53.206Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\ExpenseRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\ExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\ExpenseRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\ExpenseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:10:57.417Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GeneralMapping.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Mappings\\GeneralMapping.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Mappings\\GeneralMapping.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Mappings\\GeneralMapping.cs",
+              "RelativeToolTip": "DineDesk.Business\\Mappings\\GeneralMapping.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwEkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:09:19.309Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetExpenseByIdDto.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\GetExpenseByIdDto.cs",
+              "RelativeDocumentMoniker": "DineDesk.DTO\\ExpenseDtos\\GetExpenseByIdDto.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\GetExpenseByIdDto.cs",
+              "RelativeToolTip": "DineDesk.DTO\\ExpenseDtos\\GetExpenseByIdDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:08:51.286Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateExpenseDto.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\UpdateExpenseDto.cs",
+              "RelativeDocumentMoniker": "DineDesk.DTO\\ExpenseDtos\\UpdateExpenseDto.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\UpdateExpenseDto.cs",
+              "RelativeToolTip": "DineDesk.DTO\\ExpenseDtos\\UpdateExpenseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:08:21.923Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateExpenseDto.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\CreateExpenseDto.cs",
+              "RelativeDocumentMoniker": "DineDesk.DTO\\ExpenseDtos\\CreateExpenseDto.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\CreateExpenseDto.cs",
+              "RelativeToolTip": "DineDesk.DTO\\ExpenseDtos\\CreateExpenseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:07:58.532Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
@@ -152,7 +290,83 @@
         },
         {
           "DockedWidth": 602,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\BookingService.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Concrete\\BookingService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\BookingService.cs",
+              "RelativeToolTip": "DineDesk.Business\\Concrete\\BookingService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowDEAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:23:18.889Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResultExpenseDto.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\ResultExpenseDto.cs",
+              "RelativeDocumentMoniker": "DineDesk.DTO\\ExpenseDtos\\ResultExpenseDto.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DTO\\ExpenseDtos\\ResultExpenseDto.cs",
+              "RelativeToolTip": "DineDesk.DTO\\ExpenseDtos\\ResultExpenseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:06:01.699Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:15:33.64Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IExpenseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\IExpenseRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\IExpenseRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\IExpenseRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\ExpenseRepositories\\IExpenseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:10:49.715Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
+              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\OrderRepositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T18:15:46.765Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 602,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -165,34 +379,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
-              "RelativeToolTip": "DineDesk.DataAccess\\Repositories\\ProductRepositories\\ProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:57:26.828Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "OrdersController.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\OrdersController.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebApi\\Controllers\\OrdersController.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\OrdersController.cs",
-              "RelativeToolTip": "DineDesk.WebApi\\Controllers\\OrdersController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-26T15:50:18.254Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
             }
           ]
         }

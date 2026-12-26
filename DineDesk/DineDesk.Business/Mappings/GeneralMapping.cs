@@ -4,7 +4,10 @@ using DineDesk.DTO.BookingDtos;
 using DineDesk.DTO.CategoryDtos;
 using DineDesk.DTO.ContactDtos;
 using DineDesk.DTO.DiscountDtos;
+using DineDesk.DTO.ExpenseDtos;
 using DineDesk.DTO.FeatureDtos;
+using DineDesk.DTO.OrderDetailDtos;
+using DineDesk.DTO.OrderDtos;
 using DineDesk.DTO.ProductDtos;
 using DineDesk.DTO.SocialMediaDtos;
 using DineDesk.Entity.Entities;
@@ -60,5 +63,15 @@ public class GeneralMapping : Profile
         CreateMap<Testimonial, UpdateSocialMediaDto>().ReverseMap();
         CreateMap<Testimonial, ResultSocialMediaDto>().ReverseMap();
         CreateMap<Testimonial, GetSocialMediaByIdDto>().ReverseMap();
+
+        CreateMap<Order, ResultOrderDto>().ReverseMap();
+
+        CreateMap<OrderDetail, ResultOrderDetailDto>()
+            .ForMember(dest => dest.ProductName, opt => opt.MapFrom(src => src.Product.Name));
+
+        CreateMap<Expense, CreateExpenseDto>().ReverseMap();
+        CreateMap<Expense, UpdateExpenseDto>().ReverseMap();
+        CreateMap<Expense, ResultExpenseDto>().ReverseMap();
+        CreateMap<Expense, GetExpenseByIdDto>().ReverseMap();
     }
 }

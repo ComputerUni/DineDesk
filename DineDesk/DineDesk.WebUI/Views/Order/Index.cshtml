@@ -1,0 +1,84 @@
+﻿@model List<ResultOrderDto>
+
+@{
+    ViewData["Title"] = "Sipariş Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Sipariş İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div>
+                            <div class="card-title">Sipariş Listesi</div>
+                            <div class="card-category">Restoran masalarına ait aktif ve geçmiş siparişleri görüntüleyebilirsiniz.</div>
+                        </div>
+                        <span class="badge badge-primary" style="font-size: 13px; padding: 8px 12px;">
+                            Toplam Sipariş: @Model.Count
+                        </span>
+                    </div>
+                    <div class="card-body">
+                        @if (Model != null && Model.Any())
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Masa</th>
+                                            <th scope="col">Durum</th>
+                                            <th scope="col">Sipariş Tarihi</th>
+                                            <th scope="col">Toplam Tutar</th>
+                                            <th scope="col" class="text-right">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            var isClosed = item.Description != null && item.Description.Contains("Kapat", StringComparison.OrdinalIgnoreCase);
+                                            <tr>
+                                                <td><strong>#@item.Id</strong></td>
+                                                <td>
+                                                    <span class="badge badge-info">@item.TableNumber</span>
+                                                </td>
+                                                <td>
+                                                    @if (isClosed)
+                                                    {
+                                                        <span class="badge badge-secondary">@item.Description</span>
+                                                    }
+                                                    else
+                                                    {
+                                                        <span class="badge badge-success">@item.Description</span>
+                                                    }
+                                                </td>
+                                                <td>@item.OrderDate.ToString("dd.MM.yyyy HH:mm")</td>
+                                                <td><strong>@item.TotalPrice.ToString("N2") ₺</strong></td>
+                                                <td class="text-right">
+                                                    <a asp-controller="Order"
+                                                       asp-action="Detail"
+                                                       asp-route-id="@item.Id"
+                                                       class="btn btn-outline-primary btn-sm">
+                                                        <i class="la la-list-alt"></i> Detaylar
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="alert alert-warning mb-0">
+                                Henüz kayıtlı bir sipariş bulunmamaktadır.
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

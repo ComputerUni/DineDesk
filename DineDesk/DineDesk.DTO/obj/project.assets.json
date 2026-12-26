@@ -1,11 +1,30 @@
 {
   "version": 4,
   "targets": {
-    "net10.0": {}
+    "net10.0": {
+      "DineDesk.Entity/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/DineDesk.Entity.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/DineDesk.Entity.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "DineDesk.Entity/1.0.0": {
+      "type": "project",
+      "path": "../DineDesk.Entity/DineDesk.Entity.csproj",
+      "msbuildProject": "../DineDesk.Entity/DineDesk.Entity.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net10.0": []
+    "net10.0": [
+      "DineDesk.Entity >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\BURHAN\\.nuget\\packages\\": {},
@@ -41,7 +60,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Entity\\DineDesk.Entity.csproj": {
+              "projectPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Entity\\DineDesk.Entity.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

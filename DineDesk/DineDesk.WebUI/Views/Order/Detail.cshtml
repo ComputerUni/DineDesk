@@ -1,0 +1,283 @@
+﻿@model List<DineDesk.WebUI.Dtos.OrderDetailDtos.ResultOrderDetailDto>
+
+@{
+    ViewData["Title"] = "Sipariş Adisyonu";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+    decimal grandTotal = Model != null ? Model.Sum(x => x.TotalPrice) : 0;
+}
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<style>
+    .notepad-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 25px 15px 50px 15px;
+    }
+
+    .torn-paper {
+        position: relative;
+        width: 100%;
+        max-width: 620px;
+        background-color: #fbf8ef;
+        background-image: linear-gradient(90deg, transparent 54px, rgba(214, 92, 92, 0.35) 54px, rgba(214, 92, 92, 0.35) 56px, transparent 56px), repeating-linear-gradient( to bottom, transparent 0px, transparent 35px, rgba(116, 152, 189, 0.28) 36px );
+        background-size: 100% 100%, 100% 36px;
+        padding: 42px 38px 52px 72px;
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14), 0 2px 6px rgba(0, 0, 0, 0.08);
+        transform: rotate(-0.6deg);
+        transition: transform 0.25s ease;
+        font-family: 'Patrick Hand', cursive;
+        color: #3a3b3c; 
+    }
+
+        .torn-paper:hover {
+            transform: rotate(0deg);
+        }
+
+        .torn-paper::before {
+            content: "";
+            position: absolute;
+            top: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+            background: linear-gradient(135deg, transparent 33.33%, #fbf8ef 33.33%) 0 0, linear-gradient(225deg, transparent 33.33%, #fbf8ef 33.33%) 0 0;
+            background-size: 18px 24px;
+            background-repeat: repeat-x;
+            filter: drop-shadow(0 -2px 2px rgba(0,0,0,0.04));
+        }
+
+        .torn-paper::after {
+            content: "";
+            position: absolute;
+            bottom: -12px;
+            left: 0;
+            right: 0;
+            height: 12px;
+            background: linear-gradient(45deg, transparent 33.33%, #fbf8ef 33.33%) 0 0, linear-gradient(-45deg, transparent 33.33%, #fbf8ef 33.33%) 0 0;
+            background-size: 18px 24px;
+            background-repeat: repeat-x;
+            filter: drop-shadow(0 4px 3px rgba(0,0,0,0.08));
+        }
+
+    .spiral-holes {
+        position: absolute;
+        top: 28px;
+        bottom: 28px;
+        left: 16px;
+        width: 18px;
+        background-image: radial-gradient(circle, #e9ecef 6px, rgba(0,0,0,0.12) 7px, transparent 8px);
+        background-size: 18px 36px;
+        background-repeat: repeat-y;
+    }
+
+    .tape-strip {
+        position: absolute;
+        top: -16px;
+        left: 50%;
+        transform: translateX(-50%) rotate(1.8deg);
+        width: 130px;
+        height: 28px;
+        background-color: rgba(235, 224, 185, 0.72);
+        border-left: 1px dashed rgba(160, 145, 100, 0.35);
+        border-right: 1px dashed rgba(160, 145, 100, 0.35);
+        box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+        z-index: 2;
+    }
+
+    .pencil-text {
+        color: #36383a;
+        text-shadow: 0.4px 0.4px 0.6px rgba(54, 56, 58, 0.25);
+        letter-spacing: 0.4px;
+    }
+
+    .receipt-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        border-bottom: 2px dashed rgba(58, 59, 60, 0.45);
+        padding-bottom: 10px;
+        margin-bottom: 18px;
+    }
+
+    .receipt-brand {
+        font-family: 'Caveat', cursive;
+        font-size: 34px;
+        font-weight: 700;
+        line-height: 1;
+        margin: 0;
+        color: #2c2d2e;
+    }
+
+    .receipt-subtitle {
+        font-size: 17px;
+        color: #5b5d60;
+        margin-top: 2px;
+    }
+
+    .order-badge-pencil {
+        font-family: 'Caveat', cursive;
+        font-size: 26px;
+        font-weight: 700;
+        border: 2px solid rgba(58, 59, 60, 0.65);
+        border-radius: 12px 4px 14px 6px / 6px 14px 4px 12px;
+        padding: 2px 14px;
+        transform: rotate(2deg);
+        background: rgba(255, 255, 255, 0.35);
+    }
+
+    .pencil-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 20px;
+    }
+
+        .pencil-table th {
+            font-family: 'Caveat', cursive;
+            font-size: 23px;
+            font-weight: 700;
+            color: #2b2c2d;
+            border-bottom: 1.5px solid rgba(58, 59, 60, 0.5);
+            padding: 4px 6px 8px 6px;
+            text-align: left;
+        }
+
+        .pencil-table td {
+            padding: 8px 6px;
+            border-bottom: 1px dotted rgba(58, 59, 60, 0.3);
+            vertical-align: middle;
+        }
+
+        .pencil-table tr:hover td {
+            background-color: rgba(58, 59, 60, 0.04);
+        }
+
+    .text-center-col {
+        text-align: center !important;
+    }
+
+    .text-right-col {
+        text-align: right !important;
+    }
+
+    .count-circle {
+        display: inline-block;
+        min-width: 30px;
+        padding: 0 6px;
+        border: 1.5px solid rgba(58, 59, 60, 0.6);
+        border-radius: 50% 45% 55% 48%;
+        font-weight: 600;
+    }
+
+    .receipt-footer {
+        margin-top: 22px;
+        padding-top: 12px;
+        border-top: 2px dashed rgba(58, 59, 60, 0.5);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-note {
+        font-family: 'Caveat', cursive;
+        font-size: 22px;
+        color: #555759;
+        transform: rotate(-1.5deg);
+    }
+
+    .grand-total-box {
+        text-align: right;
+    }
+
+    .grand-total-label {
+        font-size: 18px;
+        color: #555759;
+        display: block;
+    }
+
+    .grand-total-amount {
+        font-family: 'Caveat', cursive;
+        font-size: 36px;
+        font-weight: 700;
+        color: #252627;
+        border-bottom: 3px double rgba(58, 59, 60, 0.75);
+        padding-bottom: 2px;
+    }
+</style>
+
+<div class="content">
+    <div class="container-fluid">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <h4 class="page-title mb-0">Sipariş Detayı</h4>
+            <a asp-controller="Order" asp-action="Index" class="btn btn-outline-dark btn-sm">
+                <i class="la la-arrow-left"></i> Sipariş Listesine Dön
+            </a>
+        </div>
+
+        <div class="notepad-wrapper">
+            <div class="torn-paper pencil-text">
+                <div class="tape-strip"></div>
+                <div class="spiral-holes"></div>
+
+                <div class="receipt-header">
+                    <div>
+                        <h2 class="receipt-brand">DineDesk Adisyon</h2>
+                        <div class="receipt-subtitle">Mutfak &amp; Kasa Sipariş Fişi</div>
+                    </div>
+                    <div class="order-badge-pencil">
+                        Sipariş #@ViewBag.OrderId
+                    </div>
+                </div>
+
+                @if (Model != null && Model.Any())
+                {
+                    <table class="pencil-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 36px;">#</th>
+                                <th>Ürün</th>
+                                <th class="text-center-col" style="width: 75px;">Adet</th>
+                                <th class="text-right-col" style="width: 110px;">Birim</th>
+                                <th class="text-right-col" style="width: 120px;">Tutar</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                count++;
+                                <tr>
+                                    <td>@count.</td>
+                                    <td><strong>@item.ProductName</strong></td>
+                                    <td class="text-center-col">
+                                        <span class="count-circle">@item.Count</span>
+                                    </td>
+                                    <td class="text-right-col">@item.UnitPrice.ToString("N2") ₺</td>
+                                    <td class="text-right-col"><strong>@item.TotalPrice.ToString("N2") ₺</strong></td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+
+                    <div class="receipt-footer">
+                        <div class="footer-note">
+                            ✓ Afiyet olsun! (@Model.Count kalem ürün)
+                        </div>
+                        <div class="grand-total-box">
+                            <span class="grand-total-label">GENEL TOPLAM</span>
+                            <span class="grand-total-amount">@grandTotal.ToString("N2") ₺</span>
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <div class="text-center py-4" style="font-size: 22px;">
+                        Bu adisyona henüz ürün yazılmamış...
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

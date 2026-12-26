@@ -38,6 +38,11 @@ public class OrderDetailService(IOrderDetailRepository _repository, IUnitOfWork 
         return BaseResult<OrderDetail>.Success(value);
     }
 
+    public async Task<List<OrderDetail>> GetOrderDetailsByOrderIdAsync(int id)
+    {
+        return await _repository.GetOrderDetailsByOrderIdAsync(id);
+    }
+
     public async Task<BaseResult<object>> UpdateAsync(OrderDetail entity)
     {
         var orderDetail = await _repository.GetByIdAsync(entity.Id);

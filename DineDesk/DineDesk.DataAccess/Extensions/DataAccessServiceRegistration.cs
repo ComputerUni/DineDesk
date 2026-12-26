@@ -5,8 +5,10 @@ using DineDesk.DataAccess.Repositories.BookingRepositories;
 using DineDesk.DataAccess.Repositories.CategoryRepositories;
 using DineDesk.DataAccess.Repositories.ContactRepositories;
 using DineDesk.DataAccess.Repositories.DiscountRepositories;
+using DineDesk.DataAccess.Repositories.ExpenseRepositories;
 using DineDesk.DataAccess.Repositories.FeatureRepositories;
 using DineDesk.DataAccess.Repositories.GenericRepositories;
+using DineDesk.DataAccess.Repositories.MoneyCaseRepositories;
 using DineDesk.DataAccess.Repositories.OrderDetailRepositories;
 using DineDesk.DataAccess.Repositories.OrderRepositories;
 using DineDesk.DataAccess.Repositories.ProductRepositories;
@@ -48,5 +50,7 @@ public static class DataAccessServiceRegistration
         services.AddScoped<ITestimonialRepository, TestimonialRepository>();
         services.AddScoped<IOrderRepository, OrderRepository>();
         services.AddScoped<IOrderDetailRepository, OrderDetailRepository>();
+        services.AddScoped<IMoneyCaseRepository, MoneyCaseRepository>();
+        services.AddScoped<IExpenseRepository, ExpenseRepository>();
     }
 }
