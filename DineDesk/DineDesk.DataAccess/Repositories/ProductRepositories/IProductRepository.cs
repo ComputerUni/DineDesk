@@ -12,4 +12,5 @@ public interface IProductRepository : IRepository<Product>
     Task<decimal> AverageProductPrice();
     Task<string> ProductNameByMaxPrice();
     Task<string> ProductNameByMinPrice();
+    Task<decimal> AverageHamburgerPrice();
 }

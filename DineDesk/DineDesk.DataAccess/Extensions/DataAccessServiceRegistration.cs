@@ -7,6 +7,8 @@ using DineDesk.DataAccess.Repositories.ContactRepositories;
 using DineDesk.DataAccess.Repositories.DiscountRepositories;
 using DineDesk.DataAccess.Repositories.FeatureRepositories;
 using DineDesk.DataAccess.Repositories.GenericRepositories;
+using DineDesk.DataAccess.Repositories.OrderDetailRepositories;
+using DineDesk.DataAccess.Repositories.OrderRepositories;
 using DineDesk.DataAccess.Repositories.ProductRepositories;
 using DineDesk.DataAccess.Repositories.SocialMediaRepositories;
 using DineDesk.DataAccess.Repositories.TestimonialRepositories;
@@ -44,5 +46,7 @@ public static class DataAccessServiceRegistration
         services.AddScoped<IProductRepository, ProductRepository>();
         services.AddScoped<ISocialMediaRepository, SocialMediaRepository>();
         services.AddScoped<ITestimonialRepository, TestimonialRepository>();
+        services.AddScoped<IOrderRepository, OrderRepository>();
+        services.AddScoped<IOrderDetailRepository, OrderDetailRepository>();
     }
 }

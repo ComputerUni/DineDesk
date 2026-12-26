@@ -85,4 +85,9 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
         await _unitOfWork.SaveChangesAsync();
         return BaseResult<object>.Success("Ürün bilgisi başarıyla güncellendi");
     }
+
+    public async Task<decimal> GetAverageHamburgerPrice()
+    {
+        return await _repository.AverageHamburgerPrice();
+    }
 }

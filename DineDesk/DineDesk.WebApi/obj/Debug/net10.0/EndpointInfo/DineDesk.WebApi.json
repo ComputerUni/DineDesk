@@ -1001,6 +1001,18 @@
         }
       }
     },
+    "/api/Products/(GetAverageHamburgerPrice)": {
+      "get": {
+        "tags": [
+          "Products"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/SocialMedias": {
       "get": {
         "tags": [

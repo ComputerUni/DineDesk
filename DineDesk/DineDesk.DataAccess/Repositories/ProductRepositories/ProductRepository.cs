@@ -12,6 +12,11 @@ public class ProductRepository(DineDeskContext context) : GenericRepository<Prod
         return await context.Products.AverageAsync(x => x.Price);
     }
 
+    public async Task<decimal> AverageHamburgerPrice()
+    {
+        return await context.Products.Include(x => x.Category).Where(x => x.Category.Name == "Hamburger").AverageAsync(x => x.Price);
+    }
+
     public async Task<List<Product>> GetProductsWithCategories()
     {
         return await context.Products.Include(x => x.Category).AsNoTracking().ToListAsync();

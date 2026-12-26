@@ -22,5 +22,7 @@ public static class BusinessServiceRegistration
         services.AddScoped<IProductService, ProductService>();
         services.AddScoped<ISocialMediaService, SocialMediaService>();
         services.AddScoped<ITestimonialService, TestimonialService>();
+        services.AddScoped<IOrderService, OrderService>();
+        services.AddScoped<IOrderDetailService, OrderDetailService>();
     }
 }

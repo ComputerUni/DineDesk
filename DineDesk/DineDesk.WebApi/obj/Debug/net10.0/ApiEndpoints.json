@@ -517,6 +517,16 @@
   },
   {
     "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetAverageHamburgerPrice",
+    "RelativePath": "api/Products/(GetAverageHamburgerPrice)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
     "Method": "GetAverageProductPrice",
     "RelativePath": "api/Products/(GetAverageProductPrice)",
     "HttpMethod": "GET",

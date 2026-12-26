@@ -12,4 +12,5 @@ public interface IProductService : IGenericService<Product>
     Task<decimal> GetAverageProductPrice();
     Task<string> GetProductNameByMaxPrice();
     Task<string> GetProductNameByMinPrice();
+    Task<decimal> GetAverageHamburgerPrice();
 }

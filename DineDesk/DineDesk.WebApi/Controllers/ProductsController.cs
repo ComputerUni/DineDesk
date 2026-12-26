@@ -88,6 +88,13 @@ namespace DineDesk.WebApi.Controllers
             return Ok(result);
         }
 
+        [HttpGet("(GetAverageHamburgerPrice)")]
+        public async Task<IActionResult> GetAverageHamburgerPrice()
+        {
+            var result = await _service.GetAverageHamburgerPrice();
+            return Ok(result);
+        }
+
         [HttpPost]
         public async Task<IActionResult> CreateProduct(CreateProductDto dto)
         {
