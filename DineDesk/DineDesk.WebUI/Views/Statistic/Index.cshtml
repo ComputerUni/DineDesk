@@ -1,0 +1,279 @@
+﻿@{
+    ViewData["Title"] = "İstatistikler";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h4 class="page-title mb-0">İstatistikler</h4>
+            <span class="badge badge-success px-3 py-2" style="border-radius: 20px;">
+                <i class="la la-wifi mr-1"></i> Canlı Veri Akışı
+            </span>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #ffb74d; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #ffb74d; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ffa726, #fb8c00); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(251,140,0,0.28); border: 3px solid #fff3e0;">
+                            <i class="la la-th-large" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Kategori Sayısı</div>
+                            <h4 id="categorycount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #ffb74d; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #ffb74d; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #81c784; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #81c784; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #66bb6a, #43a047); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(67,160,71,0.28); border: 3px solid #e8f5e9;">
+                            <i class="la la-cutlery" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Ürün Sayısı</div>
+                            <h4 id="productcount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #81c784; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #81c784; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #e57373; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #e57373; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ef5350, #e53935); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(229,57,53,0.28); border: 3px solid #ffebee;">
+                            <i class="la la-check-circle" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Aktif Kategori</div>
+                            <h4 id="activecategorycount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #e57373; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #e57373; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #64b5f6; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #64b5f6; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #42a5f5, #1e88e5); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(30,136,229,0.28); border: 3px solid #e3f2fd;">
+                            <i class="la la-times-circle" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Pasif Kategori</div>
+                            <h4 id="passivecategorycount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #64b5f6; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #64b5f6; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #ba68c8; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #ba68c8; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ab47bc, #8e24aa); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(142,36,170,0.28); border: 3px solid #f3e5f5;">
+                            <i class="la la-spoon" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Hamburger Sayısı</div>
+                            <h4 id="productcountbycategorynamehamburger" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #ba68c8; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #ba68c8; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #4db6ac; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #4db6ac; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #26a69a, #00897b); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(0,137,123,0.28); border: 3px solid #e0f2f1;">
+                            <i class="la la-glass" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">İçecek Sayısı</div>
+                            <h4 id="productcountbycategorynamedrink" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #4db6ac; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #4db6ac; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #7986cb; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #7986cb; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #5c6bc0, #3949ab); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(57,73,171,0.28); border: 3px solid #e8eaf6;">
+                            <i class="la la-tags" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Ortalama Fiyat</div>
+                            <h4 id="productpriceavg" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0,00 ₺</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #7986cb; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #7986cb; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #90a4ae; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #90a4ae; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #546e7a, #37474f); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(55,71,79,0.28); border: 3px solid #eceff1;">
+                            <i class="la la-arrow-circle-up" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">En Pahalı Ürün</div>
+                            <h4 id="productnamebymaxprice" style="font-weight: 700; margin: 4px 0 0 0; color: #fff; font-size: 16px;">-</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #90a4ae; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #90a4ae; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #4dd0e1; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #4dd0e1; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #26c6da, #0097a7); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(0,151,167,0.28); border: 3px solid #e0f7fa;">
+                            <i class="la la-arrow-circle-down" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">En Ucuz Ürün</div>
+                            <h4 id="productnamebyminprice" style="font-weight: 700; margin: 4px 0 0 0; color: #fff; font-size: 16px;">-</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #4dd0e1; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #4dd0e1; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #ff8a65; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #ff8a65; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ff7043, #f4511e); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(244,81,30,0.28); border: 3px solid #fbe9e7;">
+                            <i class="la la-calculator" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Ort. Burger Fiyatı</div>
+                            <h4 id="productavgpricebyhamburger" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0,00 ₺</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #ff8a65; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #ff8a65; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #f06292; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #f06292; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ec407a, #d81b60); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(216,27,96,0.28); border: 3px solid #fce4ec;">
+                            <i class="la la-shopping-cart" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Toplam Sipariş</div>
+                            <h4 id="totalordercount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #f06292; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #f06292; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #aed581; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #aed581; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #9ccc65, #7cb342); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(124,179,66,0.28); border: 3px solid #f1f8e9;">
+                            <i class="la la-fire" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Aktif Sipariş</div>
+                            <h4 id="activeordercount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #aed581; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #aed581; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #9575cd; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #9575cd; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #7e57c2, #5e35b1); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(94,53,177,0.28); border: 3px solid #ede7f6;">
+                            <i class="la la-file-text" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Son Sipariş Tutarı</div>
+                            <h4 id="lastorderprice" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0,00 ₺</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #9575cd; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #9575cd; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #4caf50; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #4caf50; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #43a047, #2e7d32); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(46,125,50,0.28); border: 3px solid #e8f5e9;">
+                            <i class="la la-money" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Kasadaki Tutar</div>
+                            <h4 id="totalmoneycaseamount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0,00 ₺</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #4caf50; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #4caf50; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #ffd54f; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #ffd54f; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #ffca28, #ffb300); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(255,179,0,0.28); border: 3px solid #fff8e1;">
+                            <i class="la la-calendar-check-o" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Bugünkü Kazanç</div>
+                            <h4 id="todaytotalprice" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0,00 ₺</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #ffd54f; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #ffd54f; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div style="position: relative; padding: 14px 18px;">
+                    <div style="width: 56px; height: 10px; background: #a1887f; border-radius: 8px 8px 0 0; margin: 0 auto;"></div>
+                    <div style="display: flex; align-items: center;">
+                        <div style="width: 10px; height: 56px; background: #a1887f; border-radius: 8px 0 0 8px;"></div>
+                        <div style="flex: 1; background: linear-gradient(145deg, #8d6e63, #6d4c41); color: #fff; border-radius: 22px; padding: 18px 12px; text-align: center; box-shadow: 0 8px 18px rgba(109,76,65,0.28); border: 3px solid #efebe9;">
+                            <i class="la la-qrcode" style="font-size: 24px; opacity: 0.9;"></i>
+                            <div style="font-size: 12px; opacity: 0.9; margin-top: 4px;">Aktif Masa Sayısı</div>
+                            <h4 id="menutablecount" style="font-weight: 700; margin: 4px 0 0 0; color: #fff;">0</h4>
+                        </div>
+                        <div style="width: 10px; height: 56px; background: #a1887f; border-radius: 0 8px 8px 0;"></div>
+                    </div>
+                    <div style="width: 56px; height: 10px; background: #a1887f; border-radius: 0 0 8px 8px; margin: 0 auto;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

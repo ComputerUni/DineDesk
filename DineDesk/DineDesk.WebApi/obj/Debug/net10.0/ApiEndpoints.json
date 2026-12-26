@@ -191,6 +191,36 @@
   },
   {
     "ContainingType": "DineDesk.WebApi.Controllers.CategoriesController",
+    "Method": "GetActiveCategoryCount",
+    "RelativePath": "api/Categories/(ActiveCategoryCount)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.CategoriesController",
+    "Method": "GetCategoryCount",
+    "RelativePath": "api/Categories/(CategoryCount)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.CategoriesController",
+    "Method": "GetPassiveCategoryCount",
+    "RelativePath": "api/Categories/(PassiveCategoryCount)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.CategoriesController",
     "Method": "GetCategory",
     "RelativePath": "api/Categories/{id}",
     "HttpMethod": "GET",
@@ -483,6 +513,66 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetAverageProductPrice",
+    "RelativePath": "api/Products/(GetAverageProductPrice)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetProductNameByMaxPrice",
+    "RelativePath": "api/Products/(GetProductNameByMaxPrice)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetProductNameByMinPrice",
+    "RelativePath": "api/Products/(GetProductNameByMinPrice)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetCategoryCount",
+    "RelativePath": "api/Products/(ProductCount)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetProductCountByHamburger",
+    "RelativePath": "api/Products/(ProductCountByHamburger)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ProductsController",
+    "Method": "GetProductCountByPizza",
+    "RelativePath": "api/Products/(ProductCountByPizza)",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

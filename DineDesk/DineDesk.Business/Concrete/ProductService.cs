@@ -28,6 +28,11 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
         return BaseResult<List<Product>>.Success(values);
     }
 
+    public async Task<decimal> GetAverageProductPrice()
+    {
+        return await _repository.AverageProductPrice();
+    }
+
     public async Task<BaseResult<Product>> GetByIdAsync(int id)
     {
         var value = await _repository.GetByIdAsync(id);
@@ -38,10 +43,35 @@ public class ProductService(IProductRepository _repository, IUnitOfWork _unitOfW
         return BaseResult<Product>.Success(value);
     }
 
+    public async Task<int> GetProductCountAsync()
+    {
+        return await _repository.ProductCount();
+    }
+
+    public async Task<int> GetProductCountByCategoryNameHamburger()
+    {
+        return await _repository.ProductCountByCategoryNameHamburger();
+    }
+
+    public async Task<int> GetProductCountByCategoryNamePizza()
+    {
+        return await _repository.ProductCountByCategoryNamePizza();
+    }
+
     public async Task<BaseResult<List<Product>>> GetProductsWithCategories()
     {
         var products = await _repository.GetProductsWithCategories();
         return BaseResult<List<Product>>.Success(products);
+    }
+
+    public async Task<string> GetProductNameByMaxPrice()
+    {
+        return await _repository.ProductNameByMaxPrice();
+    }
+
+    public async Task<string> GetProductNameByMinPrice()
+    {
+        return await _repository.ProductNameByMinPrice();
     }
 
     public async Task<BaseResult<object>> UpdateAsync(Product entity)

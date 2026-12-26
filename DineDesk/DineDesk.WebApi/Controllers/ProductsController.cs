@@ -34,6 +34,27 @@ namespace DineDesk.WebApi.Controllers
             return Ok(mappedValue);
         }
 
+        [HttpGet("(ProductCount)")]
+        public async Task<IActionResult> GetCategoryCount()
+        {
+            var result = await _service.GetProductCountAsync();
+            return Ok(result);
+        }
+
+        [HttpGet("(ProductCountByPizza)")]
+        public async Task<IActionResult> GetProductCountByPizza()
+        {
+            var result = await _service.GetProductCountByCategoryNamePizza();
+            return Ok(result);
+        }
+
+        [HttpGet("(ProductCountByHamburger)")]
+        public async Task<IActionResult> GetProductCountByHamburger()
+        {
+            var result = await _service.GetProductCountByCategoryNameHamburger();
+            return Ok(result);
+        }
+
         [HttpGet("ProductListWithCategory")]
         public async Task<IActionResult> ProductListWithCategory()
         {
@@ -44,6 +65,27 @@ namespace DineDesk.WebApi.Controllers
             }
             var mappedValues = _mapper.Map<List<ResultProductWithCategoryDto>>(result.Data);
             return Ok(mappedValues);
+        }
+
+        [HttpGet("(GetAverageProductPrice)")]
+        public async Task<IActionResult> GetAverageProductPrice()
+        {
+            var result = await _service.GetAverageProductPrice();
+            return Ok(result);
+        }
+
+        [HttpGet("(GetProductNameByMaxPrice)")]
+        public async Task<IActionResult> GetProductNameByMaxPrice()
+        {
+            var result = await _service.GetProductNameByMaxPrice();
+            return Ok(result);
+        }
+
+        [HttpGet("(GetProductNameByMinPrice)")]
+        public async Task<IActionResult> GetProductNameByMinPrice()
+        {
+            var result = await _service.GetProductNameByMinPrice();
+            return Ok(result);
         }
 
         [HttpPost]

@@ -34,6 +34,27 @@ namespace DineDesk.WebApi.Controllers
             return Ok(mappedValue);
         }
 
+        [HttpGet("(CategoryCount)")]
+        public async Task<IActionResult> GetCategoryCount()
+        {
+            var result = await _service.GetCategoryCountAsync();
+            return Ok(result);
+        }
+
+        [HttpGet("(ActiveCategoryCount)")]
+        public async Task<IActionResult> GetActiveCategoryCount()
+        {
+            var result = await _service.GetActiveCategoryCount();
+            return Ok(result);
+        }
+
+        [HttpGet("(PassiveCategoryCount)")]
+        public async Task<IActionResult> GetPassiveCategoryCount()
+        {
+            var result = await _service.GetPassiveCategoryCount();
+            return Ok(result);
+        }
+
         [HttpPost]
         public async Task<IActionResult> CreateCategory(CreateCategoryDto dto)
         {

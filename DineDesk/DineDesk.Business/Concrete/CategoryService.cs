@@ -22,6 +22,11 @@ public class CategoryService(ICategoryRepository _repository, IUnitOfWork _unitO
         return BaseResult<object>.Success("Kategori bilgisi başarıyla silindi.");
     }
 
+    public async Task<int> GetActiveCategoryCount()
+    {
+        return await _repository.ActiveCategoryCount();
+    }
+
     public async Task<BaseResult<List<Category>>> GetAllAsync()
     {
         var values = await _repository.GetAllAsync();
@@ -41,6 +46,11 @@ public class CategoryService(ICategoryRepository _repository, IUnitOfWork _unitO
     public async Task<int> GetCategoryCountAsync()
     {
         return await _repository.CategoryCount();
+    }
+
+    public async Task<int> GetPassiveCategoryCount()
+    {
+        return await _repository.PassiveCategoryCount();
     }
 
     public async Task<BaseResult<object>> UpdateAsync(Category entity)
