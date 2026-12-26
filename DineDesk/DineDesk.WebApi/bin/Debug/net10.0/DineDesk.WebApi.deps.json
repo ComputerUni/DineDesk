@@ -1018,6 +1018,9 @@
         }
       },
       "DineDesk.DTO/1.0.0": {
+        "dependencies": {
+          "DineDesk.Entity": "1.0.0"
+        },
         "runtime": {
           "DineDesk.DTO.dll": {
             "assemblyVersion": "1.0.0.0",

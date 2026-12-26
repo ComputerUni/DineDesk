@@ -400,6 +400,120 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "ExpenseList",
+    "RelativePath": "api/Expenses",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "CreateExpense",
+    "RelativePath": "api/Expenses",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DineDesk.DTO.ExpenseDtos.CreateExpenseDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "UpdateExpense",
+    "RelativePath": "api/Expenses",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DineDesk.DTO.ExpenseDtos.UpdateExpenseDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "GetExpense",
+    "RelativePath": "api/Expenses/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "DeleteExpense",
+    "RelativePath": "api/Expenses/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "GetAverageExpenseAmount",
+    "RelativePath": "api/Expenses/AverageExpenseAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "GetLastExpenseAmount",
+    "RelativePath": "api/Expenses/LastExpenseAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "GetTodayExpenseAmount",
+    "RelativePath": "api/Expenses/TodayExpenseAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.ExpensesController",
+    "Method": "GetTotalExpenseAmount",
+    "RelativePath": "api/Expenses/TotalExpenseAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "DineDesk.WebApi.Controllers.FeaturesController",
     "Method": "FeatureList",
     "RelativePath": "api/Features",

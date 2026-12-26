@@ -12,6 +12,9 @@ public class DineDeskContext(DbContextOptions options) : DbContext(options)
     {
         base.OnModelCreating(modelBuilder);
 
+        modelBuilder.Entity<Expense>()
+            .ToTable(tb => tb.UseSqlOutputClause(false));
+
         foreach(var entityType in modelBuilder.Model.GetEntityTypes())
         {
             if(typeof(BaseEntity).IsAssignableFrom(entityType.ClrType))

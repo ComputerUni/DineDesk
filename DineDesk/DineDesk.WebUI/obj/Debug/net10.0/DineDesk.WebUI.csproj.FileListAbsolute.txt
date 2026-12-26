@@ -154,3 +154,5 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\DineD
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\libman.json
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\33o2dg5uf1-{0}-ikgtc44dzg-ikgtc44dzg.gz
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\ghn5d3mqjs-{0}-533l9jid3v-533l9jid3v.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\DineDesk.Entity.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\DineDesk.Entity.pdb

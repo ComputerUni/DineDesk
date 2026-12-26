@@ -7,14 +7,30 @@
   "targets": {
     ".NETCoreApp,Version=v10.0": {
       "DineDesk.DTO/1.0.0": {
+        "dependencies": {
+          "DineDesk.Entity": "1.0.0"
+        },
         "runtime": {
           "DineDesk.DTO.dll": {}
+        }
+      },
+      "DineDesk.Entity/1.0.0": {
+        "runtime": {
+          "DineDesk.Entity.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
         }
       }
     }
   },
   "libraries": {
     "DineDesk.DTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DineDesk.Entity/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

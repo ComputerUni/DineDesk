@@ -11,3 +11,6 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\refint\
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.pdb
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\ref\DineDesk.DTO.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.F421748D.Up2Date
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\bin\Debug\net10.0\DineDesk.Entity.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\bin\Debug\net10.0\DineDesk.Entity.pdb
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.DTO\obj\Debug\net10.0\DineDesk.DTO.csproj.AssemblyReference.cache

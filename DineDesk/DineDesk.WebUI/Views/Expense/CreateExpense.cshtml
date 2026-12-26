@@ -1,0 +1,100 @@
+﻿@model CreateExpenseDto
+@using DineDesk.Entity.Enums
+
+@{
+    ViewData["Title"] = "Yeni Gider Ekle";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="page-title mb-0">Yeni Gider Girişi</h4>
+            <a asp-controller="Expense" asp-action="Index" class="btn btn-secondary btn-sm">
+                <i class="la la-arrow-left"></i> Listeye Dön
+            </a>
+        </div>
+
+        <div class="row">
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-header">
+                        <div class="card-title">Gider Bilgileri</div>
+                        <div class="card-category">Yeni bir işletme gideri eklediğinizde kasa bakiyesinden otomatik düşülür.</div>
+                    </div>
+                    <form method="post">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label asp-for="Title">Gider Başlığı</label>
+                                        <input type="text" asp-for="Title" class="form-control" placeholder="Örn: Haftalık Sebze & Meyve Alımı" />
+                                        <span asp-validation-for="Title" class="text-danger small"></span>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label asp-for="Category">Kategori</label>
+                                        <select asp-for="Category" asp-items="Html.GetEnumSelectList<ExpenseCategory>()" class="form-control">
+                                            <option value="">-- Kategori Seçiniz --</option>
+                                        </select>
+                                        <span asp-validation-for="Category" class="text-danger small"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label asp-for="Amount">Tutar (₺)</label>
+                                        <input type="number" step="0.01" min="0" asp-for="Amount" class="form-control" placeholder="0,00" />
+                                        <span asp-validation-for="Amount" class="text-danger small"></span>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label asp-for="ExpenseDate">Gider Tarihi</label>
+                                        <input type="datetime-local" asp-for="ExpenseDate"
+                                               value="@DateTime.Now.ToString("yyyy-MM-ddTHH:mm")"
+                                               class="form-control" />
+                                        <span asp-validation-for="ExpenseDate" class="text-danger small"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Description">Açıklama</label>
+                                <textarea asp-for="Description" rows="3" class="form-control" placeholder="Fatura numarası, tedarikçi bilgisi veya harcama detayı..."></textarea>
+                                <span asp-validation-for="Description" class="text-danger small"></span>
+                            </div>
+                        </div>
+
+                        <div class="card-action d-flex justify-content-end">
+                            <a asp-controller="Expense" asp-action="Index" class="btn btn-outline-secondary mr-2">İptal</a>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="la la-save"></i> Gideri Kaydet
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card bg-light">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="la la-info-circle text-primary"></i> Bilgilendirme</h5>
+                        <p class="card-text text-muted small mt-2">
+                            Girdiğiniz gider tutarı kasa raporlarına ve günlük gelir-gider dengesine doğrudan yansır.
+                        </p>
+                        <ul class="small text-muted pl-3 mb-0">
+                            <li>Fatura ve vergi ödemeleri için belge numarasını açıklama alanına ekleyin.</li>
+                            <li>Tutar alanına KDV dahil net ödeme tutarını girin.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
