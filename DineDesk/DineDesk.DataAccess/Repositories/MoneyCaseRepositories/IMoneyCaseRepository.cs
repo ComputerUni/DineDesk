@@ -5,4 +5,5 @@ namespace DineDesk.DataAccess.Repositories.MoneyCaseRepositories;
 
 public interface IMoneyCaseRepository : IRepository<MoneyCase>
 {
+    Task<decimal> TotalMoneyCaseAmount();
 }

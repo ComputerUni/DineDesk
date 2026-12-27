@@ -43,4 +43,5 @@ public class DineDeskContext(DbContextOptions options) : DbContext(options)
     public DbSet<OrderDetail> OrderDetails { get; set; }
     public DbSet<MoneyCase> MoneyCases { get; set; }
     public DbSet<Expense> Expenses { get; set; }
+    public DbSet<MenuTable> MenuTables { get; set; }
 }

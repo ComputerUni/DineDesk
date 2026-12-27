@@ -8,4 +8,5 @@ public interface IOrderRepository : IRepository<Order>
     Task<int> TotalOrderCount();
     Task<int> ActiveOrderCount();
     Task<decimal> LastOrderPrice();
+    Task<decimal> TodayTotalPrice();
 }

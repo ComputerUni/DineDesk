@@ -50,5 +50,14 @@ namespace DineDesk.WebApi.Controllers
             var value = await _service.GetLastOrderPrice();
             return Ok(value);
         }
+
+        [HttpGet("TodayTotalPrice")]
+        public async Task<IActionResult> GetTodayTotalPrice()
+        {
+            var value = await _service.GetTodayTotalPrice();
+            return Ok(value);
+        }
+
+
     }
 }

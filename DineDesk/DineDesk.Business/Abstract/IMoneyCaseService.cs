@@ -4,4 +4,5 @@ namespace DineDesk.Business.Abstract;
 
 public interface IMoneyCaseService : IGenericService<MoneyCase>
 {
+    Task<decimal> GetTotalMoneyCaseAmount();
 }

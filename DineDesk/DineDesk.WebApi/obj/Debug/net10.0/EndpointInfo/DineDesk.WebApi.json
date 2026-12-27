@@ -965,6 +965,30 @@
         }
       }
     },
+    "/api/MenuTables/MenuTableCount": {
+      "get": {
+        "tags": [
+          "MenuTables"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/MoneyCases/TotalMoneyCaseAmount": {
+      "get": {
+        "tags": [
+          "MoneyCases"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/Orders": {
       "get": {
         "tags": [
@@ -1029,6 +1053,18 @@
       }
     },
     "/api/Orders/LastOrder": {
+      "get": {
+        "tags": [
+          "Orders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Orders/TodayTotalPrice": {
       "get": {
         "tags": [
           "Orders"
@@ -2215,6 +2251,12 @@
     },
     {
       "name": "Features"
+    },
+    {
+      "name": "MenuTables"
+    },
+    {
+      "name": "MoneyCases"
     },
     {
       "name": "Orders"

@@ -49,6 +49,11 @@ public class OrderService(IOrderRepository _repository, IUnitOfWork _unitOfWork)
         return await _repository.LastOrderPrice();
     }
 
+    public async Task<decimal> GetTodayTotalPrice()
+    {
+        return await _repository.TodayTotalPrice();
+    }
+
     public async Task<int> GetTotalOrderCount()
     {
         return await _repository.TotalOrderCount();

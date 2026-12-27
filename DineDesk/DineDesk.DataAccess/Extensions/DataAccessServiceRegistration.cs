@@ -8,6 +8,7 @@ using DineDesk.DataAccess.Repositories.DiscountRepositories;
 using DineDesk.DataAccess.Repositories.ExpenseRepositories;
 using DineDesk.DataAccess.Repositories.FeatureRepositories;
 using DineDesk.DataAccess.Repositories.GenericRepositories;
+using DineDesk.DataAccess.Repositories.MenuTableRepositories;
 using DineDesk.DataAccess.Repositories.MoneyCaseRepositories;
 using DineDesk.DataAccess.Repositories.OrderDetailRepositories;
 using DineDesk.DataAccess.Repositories.OrderRepositories;
@@ -52,5 +53,6 @@ public static class DataAccessServiceRegistration
         services.AddScoped<IOrderDetailRepository, OrderDetailRepository>();
         services.AddScoped<IMoneyCaseRepository, MoneyCaseRepository>();
         services.AddScoped<IExpenseRepository, ExpenseRepository>();
+        services.AddScoped<IMenuTableRepository, MenuTableRepository>();
     }
 }

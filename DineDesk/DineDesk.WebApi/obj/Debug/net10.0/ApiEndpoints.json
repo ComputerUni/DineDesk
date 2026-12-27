@@ -588,6 +588,26 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "GetMenuTableCount",
+    "RelativePath": "api/MenuTables/MenuTableCount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MoneyCasesController",
+    "Method": "GetTotalMoneyCaseAmount",
+    "RelativePath": "api/MoneyCases/TotalMoneyCaseAmount",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
     "Method": "OrderList",
     "RelativePath": "api/Orders",
@@ -627,6 +647,16 @@
     "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
     "Method": "GetLastOrderPrice",
     "RelativePath": "api/Orders/LastOrder",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.OrdersController",
+    "Method": "GetTodayTotalPrice",
+    "RelativePath": "api/Orders/TodayTotalPrice",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
