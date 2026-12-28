@@ -156,3 +156,15 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compr
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\ghn5d3mqjs-{0}-533l9jid3v-533l9jid3v.gz
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\DineDesk.Entity.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\DineDesk.Entity.pdb
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\0570667qa7-{0}-t2yfdf9nvr-t2yfdf9nvr.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\7mpgm8zzau-{0}-gcex133j7t-gcex133j7t.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\ez7zc8jcor-{0}-zuvuklkj3l-zuvuklkj3l.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\hho9eqb7a8-{0}-rf9f4pws8w-rf9f4pws8w.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\nqil8phxc9-{0}-pbup2pr0gb-pbup2pr0gb.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\kgmqvbjlpi-{0}-0ezrc3ek9g-0ezrc3ek9g.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\ndjfvf2g80-{0}-yahiwgkxwu-yahiwgkxwu.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\9kam6e3evj-{0}-xn1hjbft2x-xn1hjbft2x.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\8zgou9c7fo-{0}-ikbvthl94z-ikbvthl94z.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\p99w4bxvsv-{0}-95dnrx32fu-95dnrx32fu.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\bf3x6v7vly-{0}-0h1hq80lqs-0h1hq80lqs.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\nv951d3icz-{0}-ar6op5pqch-ar6op5pqch.gz
