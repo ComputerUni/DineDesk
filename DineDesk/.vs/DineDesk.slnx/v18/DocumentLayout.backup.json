@@ -1,32 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\shared\\components\\_defaultabout\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\shared\\components\\_defaultabout\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\shared\\components\\_defaultourmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\shared\\components\\_defaultourmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\views\\default\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\views\\default\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\viewcomponents\\defaultcomponents\\_defaultourmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\viewcomponents\\defaultcomponents\\_defaultourmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\wwwroot\\feane-1.0.0\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\wwwroot\\feane-1.0.0\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webui\\viewcomponents\\defaultcomponents\\_defaultaboutviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{76D5AB44-4022-ECD1-58CD-20E890488B7E}|DineDesk.WebUI\\DineDesk.WebUI.csproj|solutionrelative:dinedesk.webui\\viewcomponents\\defaultcomponents\\_defaultaboutviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -34,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 602,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -55,90 +30,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultAbout\\Default.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultAbout\\Default.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultAbout\\Default.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultAbout\\Default.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-28T13:29:13.979Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_DefaultAboutViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultAboutViewComponent.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultAboutViewComponent.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultAboutViewComponent.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultAboutViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T13:28:41.003Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Default\\Index.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Default\\Index.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Default\\Index.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Default\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-28T13:26:51.961Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "index.html",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\wwwroot\\feane-1.0.0\\index.html",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\wwwroot\\feane-1.0.0\\index.html",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\wwwroot\\feane-1.0.0\\index.html",
-              "RelativeToolTip": "DineDesk.WebUI\\wwwroot\\feane-1.0.0\\index.html",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAAAEMEAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
-              "WhenOpened": "2026-12-28T13:24:53.106Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Default.cshtml",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultOurMenu\\Default.cshtml",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultOurMenu\\Default.cshtml",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultOurMenu\\Default.cshtml",
-              "RelativeToolTip": "DineDesk.WebUI\\Views\\Shared\\Components\\_DefaultOurMenu\\Default.cshtml",
-              "ViewState": "AgIAAGECAAAAAAAAAAAAAHYCAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-28T13:24:31.155Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_DefaultOurMenuViewComponent.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultOurMenuViewComponent.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultOurMenuViewComponent.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultOurMenuViewComponent.cs",
-              "RelativeToolTip": "DineDesk.WebUI\\ViewComponents\\DefaultComponents\\_DefaultOurMenuViewComponent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-28T13:23:51.764Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
             }
           ]
         },
