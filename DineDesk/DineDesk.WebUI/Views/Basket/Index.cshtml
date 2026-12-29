@@ -1,0 +1,180 @@
+﻿@model List<ResultBasketDto>
+
+@{
+    Layout = null;
+    decimal totalAmount = Model?.Sum(x => x.TotalPrice) ?? 0;
+    int totalCount = Model?.Sum(x => x.Count) ?? 0;
+    int menuTableId = Model?.FirstOrDefault()?.MenuTableId ?? (ViewBag.MenuTableId ?? 1);
+}
+
+<!DOCTYPE html>
+<html>
+
+@await Component.InvokeAsync("_UILayoutHead")
+
+<body class="sub_page">
+
+    @await Component.InvokeAsync("_MenuNavbar")
+
+    <section class="food_section layout_padding-bottom pt-5" style="background-color: #f8f9fa; min-height: 75vh;">
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 pb-3 border-bottom">
+                <div>
+                    <h2 class="font-weight-bold mb-1" style="color: #222831;">Sepetim</h2>
+                    <p class="text-muted mb-0">Siparişinizi onaylamadan önce ürün adetlerini güncelleyebilirsiniz.</p>
+                </div>
+                <div class="mt-2 mt-md-0">
+                    <span class="badge px-3 py-2" style="background-color: #222831; color: #ffbe33; font-size: 0.95rem; border-radius: 30px;">
+                        <i class="fa fa-cutlery mr-2"></i>Masa No: #@menuTableId
+                    </span>
+                </div>
+            </div>
+
+            @if (Model != null && Model.Any())
+            {
+                <div class="row">
+                    <div class="col-lg-8 mb-4">
+                        <div class="card border-0 shadow-sm" style="border-radius: 15px; overflow: hidden;">
+                            <div class="card-body p-0">
+                                <div class="table-responsive">
+                                    <table class="table table-hover align-middle mb-0">
+                                        <thead style="background-color: #222831; color: #ffffff;">
+                                            <tr>
+                                                <th class="border-0 py-3 pl-4">Ürün</th>
+                                                <th class="border-0 py-3 text-center">Birim Fiyat</th>
+                                                <th class="border-0 py-3 text-center">Adet</th>
+                                                <th class="border-0 py-3 text-right pr-4">Toplam</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @foreach (var item in Model)
+                                            {
+                                                <tr>
+                                                    <td class="py-3 pl-4 align-middle">
+                                                        <div class="d-flex align-items-center">
+                                                            <img src="@item.ImageUrl"
+                                                                 alt="@item.ProductName"
+                                                                 style="width: 64px; height: 64px; object-fit: cover; border-radius: 12px;"
+                                                                 class="mr-3 shadow-sm" />
+                                                            <div>
+                                                                <h6 class="font-weight-bold mb-1" style="color: #222831;">@item.ProductName</h6>
+                                                                <small class="text-muted">Taze & Sıcak Servis</small>
+                                                            </div>
+                                                        </div>
+                                                    </td>
+                                                    <td class="py-3 text-center align-middle font-weight-medium text-secondary">
+                                                        @item.Price.ToString("N2") ₺
+                                                    </td>
+                                                    <td class="py-3 text-center align-middle">
+                                                        <div class="d-inline-flex align-items-center bg-light rounded-pill p-1 border">
+                                                            <form asp-controller="Basket" asp-action="DecreaseCount" method="post" class="m-0">
+                                                                <input type="hidden" name="id" value="@item.Id" />
+                                                                <input type="hidden" name="menuTableId" value="@menuTableId" />
+                                                                <button type="submit"
+                                                                        class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                                        style="width: 30px; height: 30px; background-color: #ffffff; color: #222831; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                                                                    <i class="fa @(item.Count == 1 ? "fa-trash text-danger" : "fa-minus")"></i>
+                                                                </button>
+                                                            </form>
+
+                                                            <span class="mx-3 font-weight-bold" style="min-width: 20px; color: #222831;">@item.Count</span>
+
+                                                            <form asp-controller="Basket" asp-action="IncreaseCount" method="post" class="m-0">
+                                                                <input type="hidden" name="id" value="@item.Id" />
+                                                                <input type="hidden" name="menuTableId" value="@menuTableId" />
+                                                                <button type="submit"
+                                                                        class="btn btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                                        style="width: 30px; height: 30px; background-color: #ffbe33; color: #222831; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                                                                    <i class="fa fa-plus"></i>
+                                                                </button>
+                                                            </form>
+                                                        </div>
+                                                    </td>
+                                                    <td class="py-3 text-right pr-4 align-middle font-weight-bold" style="color: #222831; font-size: 1.05rem;">
+                                                        @item.TotalPrice.ToString("N2") ₺
+                                                    </td>
+                                                </tr>
+                                            }
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-3">
+                            <a href="/Menu/Index/@menuTableId" class="btn btn-outline-dark rounded-pill px-4">
+                                <i class="fa fa-arrow-left mr-2"></i>Menüye Dön & Ürün Ekle
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm" style="border-radius: 15px;">
+                            <div class="card-header border-0 py-3" style="background-color: #222831; color: #ffffff; border-radius: 15px 15px 0 0;">
+                                <h5 class="mb-0 font-weight-bold">Sipariş Özeti</h5>
+                            </div>
+                            <div class="card-body p-4">
+                                <div class="form-group mb-3">
+                                    <label class="small text-muted font-weight-bold">İndirim Kuponu</label>
+                                    <div class="input-group">
+                                        <input type="text"
+                                               class="form-control text-uppercase"
+                                               placeholder="Örn: INDIRIM20"
+                                               style="border-radius: 25px 0 0 25px; border-right: 0;" />
+                                        <div class="input-group-append">
+                                            <button type="button"
+                                                    class="btn font-weight-bold px-3"
+                                                    style="background-color: #222831; color: #ffbe33; border-radius: 0 25px 25px 0;">
+                                                Kuponu Uygula
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <hr />
+
+                                <div class="d-flex justify-content-between mb-3">
+                                    <span class="text-muted">Toplam Ürün Adedi</span>
+                                    <span class="font-weight-bold">@totalCount Adet</span>
+                                </div>
+
+                                <div class="d-flex justify-content-between align-items-center mb-4">
+                                    <span class="h6 font-weight-bold mb-0">Toplam Tutar</span>
+                                    <span class="h4 font-weight-bold mb-0" style="color: #e69c00;">@totalAmount.ToString("N2") ₺</span>
+                                </div>
+
+                                <button type="button"
+                                        class="btn btn-block py-3 font-weight-bold shadow-sm"
+                                        style="background-color: #ffbe33; color: #222831; border-radius: 30px; font-size: 1.05rem;">
+                                    <i class="fa fa-check-circle mr-2"></i>Siparişi Onayla
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="card border-0 shadow-sm text-center py-5 px-3" style="border-radius: 15px;">
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <i class="fa fa-shopping-basket fa-4x" style="color: #ffbe33;"></i>
+                        </div>
+                        <h4 class="font-weight-bold" style="color: #222831;">Sepetiniz Şu An Boş</h4>
+                        <p class="text-muted mb-4">Masaya sipariş vermek için menüdeki lezzetli ürünlerden seçim yapabilirsiniz.</p>
+                        <a href="/Menu/Index/@menuTableId" class="btn px-5 py-2 font-weight-bold" style="background-color: #ffbe33; color: #222831; border-radius: 30px;">
+                            Menüye Git
+                        </a>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+
+    @await Component.InvokeAsync("_UILayoutFooter")
+
+    @await Component.InvokeAsync("_UILayoutScript")
+
+</body>
+
+</html>
