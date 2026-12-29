@@ -67,5 +67,13 @@ namespace DineDesk.WebUI.Controllers
             ModelState.AddApiErrors(errorContent);
             return View();
         }
+
+        [HttpPost]
+        public async Task<IActionResult> RemoveItem(int id, int menuTableId)
+        {
+            var client = _httpClientFactory.CreateClient("DineDeskApi");
+            var responseMessage = await client.DeleteAsync($"Baskets/{id}");
+            return RedirectToAction(nameof(Index), new { id = menuTableId });
+        }
     }
 }

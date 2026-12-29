@@ -44,5 +44,12 @@ namespace DineDesk.WebApi.Controllers
             var result = await _service.DecreaseCount(id);
             return result.IsSuccessful ? Ok(result) : BadRequest(result);
         }
+
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteBasket(int id)
+        {
+            var result = await _service.RemoveBasketItem(id);
+            return result.IsSuccessful ? Ok(result) : BadRequest(result);
+        }
     }
 }

@@ -72,6 +72,7 @@ public class BasketService(IBasketRepository _repository, IMenuTableRepository _
         else
         {
             _repository.Delete(item);
+            await _unitOfWork.SaveChangesAsync();
         }
 
         var remainingItems = await _repository.GetBasketByMenuTableNumberAsync(item.MenuTableId);
@@ -125,6 +126,33 @@ public class BasketService(IBasketRepository _repository, IMenuTableRepository _
         item.TotalPrice = item.Count * item.Price;
         _repository.Update(item);
         await _unitOfWork.SaveChangesAsync();
+        return BaseResult<object>.Success();
+    }
+
+    public async Task<BaseResult<object>> RemoveBasketItem(int id)
+    {
+        var basketItem = await _repository.GetByIdAsync(id);
+        if(basketItem is null)
+        {
+            return BaseResult<object>.Fail("Sepet ögesi bulunamadı.");
+        }
+
+        var menuTableId = basketItem.MenuTableId;
+        _repository.Delete(basketItem);
+        await _unitOfWork.SaveChangesAsync();
+
+        var remainingItems = await _repository.GetBasketByMenuTableNumberAsync(menuTableId);
+        if(remainingItems is null || !remainingItems.Any())
+        {
+            var menuTable = await _menuRepository.GetByIdAsync(menuTableId);
+            if(menuTable != null && menuTable.Status)
+            {
+                menuTable.Status = false;
+                _menuRepository.Update(menuTable);
+                await _unitOfWork.SaveChangesAsync();
+            }
+        }
+
         return BaseResult<object>.Success();
     }
 

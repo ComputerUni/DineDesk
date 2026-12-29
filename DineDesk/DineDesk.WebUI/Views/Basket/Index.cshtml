@@ -44,6 +44,7 @@
                                                 <th class="border-0 py-3 text-center">Birim Fiyat</th>
                                                 <th class="border-0 py-3 text-center">Adet</th>
                                                 <th class="border-0 py-3 text-right pr-4">Toplam</th>
+                                                <th class="border-0 py-3 text-center pr-4">Sil</th>
                                             </tr>
                                         </thead>
                                         <tbody>
@@ -92,6 +93,18 @@
                                                     </td>
                                                     <td class="py-3 text-right pr-4 align-middle font-weight-bold" style="color: #222831; font-size: 1.05rem;">
                                                         @item.TotalPrice.ToString("N2") ₺
+                                                    </td>
+                                                    <td class="py-3 text-center pr-4 align-middle">
+                                                        <form asp-controller="Basket" asp-action="RemoveItem" method="post" class="m-0">
+                                                            <input type="hidden" name="id" value="@item.Id" />
+                                                            <input type="hidden" name="menuTableId" value="@menuTableId" />
+                                                            <button type="submit"
+                                                                    class="btn btn-sm btn-outline-danger rounded-circle d-inline-flex align-items-center justify-content-center"
+                                                                    style="width: 32px; height: 32px;"
+                                                                    title="Ürünü Kaldır">
+                                                                <i class="fa fa-trash"></i>
+                                                            </button>
+                                                        </form>
                                                     </td>
                                                 </tr>
                                             }

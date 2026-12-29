@@ -9,4 +9,5 @@ public interface IBasketService : IGenericService<Basket>
     Task<BaseResult<object>> AddToBasket(Basket basket);
     Task<BaseResult<object>> IncreaseCount(int basketId);
     Task<BaseResult<object>> DecreaseCount(int basketId);
+    Task<BaseResult<object>> RemoveBasketItem(int id);
 }
