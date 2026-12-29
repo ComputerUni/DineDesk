@@ -1,0 +1,22 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+
+@await Component.InvokeAsync("_UILayoutHead")
+
+<body class="sub_page">
+
+    @await Component.InvokeAsync("_MenuNavbar")
+
+    @await Component.InvokeAsync("_MenuProductList")
+
+    @await Component.InvokeAsync("_UILayoutFooter")
+
+    @await Component.InvokeAsync("_UILayoutScript")
+
+</body>
+
+</html>
