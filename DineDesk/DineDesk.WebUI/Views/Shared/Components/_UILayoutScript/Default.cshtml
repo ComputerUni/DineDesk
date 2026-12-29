@@ -18,6 +18,12 @@
 <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCh39n5U-4IoWpsVGUHWdqB6puEkhRLdmI&callback=myMap">
 </script>
 <!-- End Google Map -->
+<style>
+    .swal2-popup .nice-select {
+        display: none !important;
+    }
+</style>
+
 
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
@@ -44,4 +50,41 @@
             }
         });
     }
+</script>
+
+<script>
+    $(document).ready(function () {
+        $("#defaultBookingForm").on("submit", function (e) {
+            e.preventDefault();
+            var form = $(this);
+
+            $.ajax({
+                url: form.attr("action"),
+                type: "POST",
+                data: form.serialize(),
+                success: function (htmlResponse) {
+                    var errorMatch = htmlResponse.match(/icon:\s*['"]error['"][\s\S]*?html:\s*(".*?"|'.*?')/);
+                    if (errorMatch) {
+                        Swal.fire({
+                            icon: "error",
+                            title: "Rezervasyon Oluşturulamadı",
+                            html: JSON.parse(errorMatch[1]),
+                            confirmButtonText: "Düzenle",
+                            confirmButtonColor: "#222831"
+                        });
+                        return;
+                    }
+
+                    form[0].reset();
+                    Swal.fire({
+                        icon: "success",
+                        title: "Rezervasyon Alındı!",
+                        text: "Rezervasyon talebiniz başarıyla alındı.",
+                        confirmButtonText: "Tamam",
+                        confirmButtonColor: "#ffbe33"
+                    });
+                }
+            });
+        });
+    });
 </script>

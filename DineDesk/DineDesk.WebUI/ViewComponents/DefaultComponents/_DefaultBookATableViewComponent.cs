@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using DineDesk.WebUI.Dtos.BookingDtos;
+using Microsoft.AspNetCore.Mvc;
 
 namespace DineDesk.WebUI.ViewComponents.DefaultComponents
 {
@@ -6,7 +7,7 @@ namespace DineDesk.WebUI.ViewComponents.DefaultComponents
     {
         public IViewComponentResult Invoke()
         {
-            return View();
+            return View(new CreateBookingDto());
         }
     }
 }
