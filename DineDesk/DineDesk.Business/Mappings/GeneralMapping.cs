@@ -1,5 +1,6 @@
 ﻿using AutoMapper;
 using DineDesk.DTO.AboutDtos;
+using DineDesk.DTO.BasketDtos;
 using DineDesk.DTO.BookingDtos;
 using DineDesk.DTO.CategoryDtos;
 using DineDesk.DTO.ContactDtos;
@@ -74,5 +75,10 @@ public class GeneralMapping : Profile
         CreateMap<Expense, UpdateExpenseDto>().ReverseMap();
         CreateMap<Expense, ResultExpenseDto>().ReverseMap();
         CreateMap<Expense, GetExpenseByIdDto>().ReverseMap();
+
+        CreateMap<Basket, CreateBasketDto>().ReverseMap();
+        CreateMap<Basket, ResultBasketDto>()
+            .ForMember(dest => dest.ProductName, opt => opt.MapFrom(src => src.Product.Name))
+            .ForMember(dest => dest.ImageUrl, opt => opt.MapFrom(src => src.Product.ImageUrl));
     }
 }

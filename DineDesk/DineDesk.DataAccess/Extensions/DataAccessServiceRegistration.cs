@@ -1,6 +1,7 @@
 ﻿using DineDesk.DataAccess.Concrete;
 using DineDesk.DataAccess.Interceptors;
 using DineDesk.DataAccess.Repositories.AboutRepositories;
+using DineDesk.DataAccess.Repositories.BasketRepositories;
 using DineDesk.DataAccess.Repositories.BookingRepositories;
 using DineDesk.DataAccess.Repositories.CategoryRepositories;
 using DineDesk.DataAccess.Repositories.ContactRepositories;
@@ -54,5 +55,6 @@ public static class DataAccessServiceRegistration
         services.AddScoped<IMoneyCaseRepository, MoneyCaseRepository>();
         services.AddScoped<IExpenseRepository, ExpenseRepository>();
         services.AddScoped<IMenuTableRepository, MenuTableRepository>();
+        services.AddScoped<IBasketRepository, BasketRepository>();
     }
 }
