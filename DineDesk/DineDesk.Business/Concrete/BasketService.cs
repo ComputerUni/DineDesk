@@ -2,21 +2,32 @@
 using DineDesk.Business.Base;
 using DineDesk.DataAccess.Repositories.BasketRepositories;
 using DineDesk.DataAccess.Repositories.MenuTableRepositories;
+using DineDesk.DataAccess.Repositories.ProductRepositories;
 using DineDesk.DataAccess.UnitOfWorks;
 using DineDesk.Entity.Entities;
 
 namespace DineDesk.Business.Concrete;
 
-public class BasketService(IBasketRepository _repository, IMenuTableRepository _menuRepository, IUnitOfWork _unitOfWork) : IBasketService
+public class BasketService(IBasketRepository _repository, IMenuTableRepository _menuRepository, IProductRepository _productRepository, IUnitOfWork _unitOfWork) : IBasketService
 {
     public async Task<BaseResult<object>> AddToBasket(Basket basket)
     {
+        var product = await _productRepository.GetByIdAsync(basket.ProductId);
+        if (product == null)
+        {
+            return BaseResult<object>.Fail("Ürün bulunamadı.");
+        }
+
+        basket.MenuTableId = basket.MenuTableId == 0 ? 2 : basket.MenuTableId;
+        basket.Price = product.Price;
+
         var existingItem = await _repository.GetBasketByTableAndProductAsync(basket.MenuTableId, basket.ProductId);
         if(existingItem != null)
         {
             existingItem.Count += 1;
             existingItem.TotalPrice = existingItem.Count * existingItem.Price;
             _repository.Update(existingItem);
+            await _unitOfWork.SaveChangesAsync();
             return BaseResult<object>.Success();
         }
         else

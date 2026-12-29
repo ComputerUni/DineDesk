@@ -19,22 +19,29 @@
 </script>
 <!-- End Google Map -->
 
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 <script>
     function showProductId(value) {
         var id = value;
         $.ajax({
-            type:'post',
-            data: {item:id},
-            contentType: 'json',
-            success: function(){
+            type: 'POST',
+            url: '/Basket/AddToBasket',
+            data: { ProductId: id },
+            success: function () {
                 Swal.fire({
                     title: "Seçilen Ürün ID: " + id,
                     text: "Seçtiğiniz ürün sepete eklendi!",
                     icon: "success"
                 });
+            },
+            error: function (xhr) {
+                console.error(xhr.responseText);
+                Swal.fire({
+                    title: "Hata",
+                    text: xhr.responseText || "Ürün sepete eklenemedi.",
+                    icon: "error"
+                });
             }
-        })
+        });
     }
 </script>
-
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>

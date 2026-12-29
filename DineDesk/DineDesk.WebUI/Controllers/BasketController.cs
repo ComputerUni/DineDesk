@@ -30,13 +30,11 @@ namespace DineDesk.WebUI.Controllers
             var responseMessage = await client.PostAsync("Baskets", stringContent);
             if (responseMessage.IsSuccessStatusCode)
             {
-                return RedirectToAction(nameof(Index));
+                return Ok();
             }
 
             var errorContent = await responseMessage.Content.ReadAsStringAsync();
-            ModelState.AddApiErrors(errorContent);
-
-            return View(dto);
+            return BadRequest(errorContent);
         }
 
         [HttpPost]
