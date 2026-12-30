@@ -29,14 +29,61 @@
                 }).catch((err) => { console.log(err) });
 
                 connection.on("ReceiveBookingList", (value) => {
-                    console.log(value);
-                    var list = Array.isArray(value) ? value : (value.data || value.Data || []);
-                    $("#bookingList").empty();
-                    list.forEach((item) => {
-                        var name = item.name || item.Name || "";
-                        $("#bookingList").append(`<li class="list-group-item">${name}</li>`);
+                    var list = value.data || [];
+
+                    if (list.length === 0) {
+                        $("#bookingList").html(`
+                        <div class="alert alert-warning mt-3" role="alert">
+                            Henüz kayıtlı bir rezervasyon bulunmamaktadır. Sağ üstteki <strong>Yeni Rezervasyon Girişi</strong> butonundan ekleyebilirsiniz.
+                        </div>
+                    `);
+                        return;
+                    }
+
+                    let tableHtml = `<table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Ad Soyad</th>
+                                            <th scope="col">Telefon</th>
+                                            <th scope="col">E-Posta</th>
+                                            <th scope="col">Kişi Sayısı</th>
+                                            <th scope="col">Rezervasyon Tarihi</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>`;
+
+                    $.each(list, (index, item) => {
+                        var formattedDate = new Date(item.date).toLocaleString("tr-TR", {
+                            day: "2-digit",
+                            month: "2-digit",
+                            year: "numeric",
+                            hour: "2-digit",
+                            minute: "2-digit"
+                        });
+
+                        tableHtml += `<tr>
+                                    <td>${index + 1}</td>
+                                    <td><strong>${item.name}</strong></td>
+                                    <td>${item.phone}</td>
+                                    <td>${item.mail}</td>
+                                    <td><span class="badge badge-info">${item.person} Kişi</span></td>
+                                    <td>${formattedDate}</td>
+                                    <td>
+                                        <a href="/Booking/DeleteBooking/${item.id}" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                            <i class="la la-trash"></i> Sil
+                                        </a>
+                                        <a href="/Booking/UpdateBooking/${item.id}" class="btn btn-outline-warning btn-round btn-sm">
+                                            <i class="la la-edit"></i> Güncelle
+                                        </a>
+                                    </td>
+                                  </tr>`;
                     });
-                })
+
+                    tableHtml += "</tbody></table>";
+                    $("#bookingList").html(tableHtml);
+                });
             })
         </script>
 
@@ -56,57 +103,7 @@
                             Rezervasyon ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
                         </div>
 
-                        @if (Model == null || !Model.Any())
-                        {
-                            <div class="alert alert-warning mt-3" role="alert">
-                                Henüz kayıtlı bir rezervasyon bulunmamaktadır. Sağ üstteki <strong>Yeni Rezervasyon Girişi</strong> butonundan ekleyebilirsiniz.
-                            </div>
-                        }
-                        else
-                        {
-                            <div class="table-responsive">
-                                <table class="table table-hover mt-3">
-                                    <thead>
-                                        <tr>
-                                            <th scope="col">#</th>
-                                            <th scope="col">Ad Soyad</th>
-                                            <th scope="col">Telefon</th>
-                                            <th scope="col">E-Posta</th>
-                                            <th scope="col">Kişi Sayısı</th>
-                                            <th scope="col">Rezervasyon Tarihi</th>
-                                            <th scope="col">İşlemler</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        @foreach (var item in Model)
-                                        {
-                                            count++;
-                                            <tr>
-                                                <td>@count</td>
-                                                <td><strong>@item.Name</strong></td>
-                                                <td>@item.Phone</td>
-                                                <td>@item.Mail</td>
-                                                <td>
-                                                    <span class="badge badge-info">@item.Person Kişi</span>
-                                                </td>
-                                                <td>@item.Date.ToString("dd.MM.yyyy HH:mm")</td>
-                                                <td>
-                                                    <a href="/Booking/DeleteBooking/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
-                                                        <i class="la la-trash"></i> Sil
-                                                    </a>
-                                                    <a href="/Booking/UpdateBooking/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
-                                                        <i class="la la-edit"></i> Güncelle
-                                                    </a>
-                                                </td>
-                                            </tr>
-                                        }
-                                    </tbody>
-                                </table>
-                            </div>
-                        }
-                        <div class="col-md-8">
-                            <ul class="list-group" id="bookingList"></ul>
-                        </div>
+                        <div id="bookingList"></div>
                     </div>
                 </div>
             </div>
