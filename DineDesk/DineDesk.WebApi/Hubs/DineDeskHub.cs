@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.SignalR;
 
 namespace DineDesk.WebApi.Hubs
 {
-    public class DineDeskHub(ICategoryService _categoryService, IProductService _productService, IOrderService _orderService, IMoneyCaseService _moneyCaseService, IMenuTableService _menuTableService, IExpenseService _expenseService, IBookingService _bookingService) : Hub
+    public class DineDeskHub(ICategoryService _categoryService, IProductService _productService, IOrderService _orderService, IMoneyCaseService _moneyCaseService, IMenuTableService _menuTableService, IExpenseService _expenseService, IBookingService _bookingService, INotificationService _notificationService) : Hub
     {
         public async Task SendCategoryCount()
         {
@@ -130,5 +130,14 @@ namespace DineDesk.WebApi.Hubs
             var values = await _bookingService.GetAllAsync();
             await Clients.All.SendAsync("ReceiveBookingList", values);
         }
+
+
+        public async Task SendNotification()
+        {
+            var value = await _notificationService.NotificationCountByStatusFalse();
+            await Clients.All.SendAsync("ReceiveNotificationCountByFalse", value);
+        }
+
+
     }
 }

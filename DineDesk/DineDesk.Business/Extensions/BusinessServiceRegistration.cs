@@ -28,5 +28,6 @@ public static class BusinessServiceRegistration
         services.AddScoped<IMoneyCaseService, MoneyCaseService>();
         services.AddScoped<IMenuTableService, MenuTableService>();
         services.AddScoped<IBasketService, BasketService>();
+        services.AddScoped<INotificationService, NotificationService>();
     }
 }

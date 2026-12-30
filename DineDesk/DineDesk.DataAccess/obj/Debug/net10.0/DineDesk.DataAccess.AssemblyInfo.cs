@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DineDesk.DataAccess")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42937ad8b1af57201e1b6bc5913e3c0ae99f979e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ec64fc5beb5236ffabac2959178f9cf744a2ac4")]
 [assembly: System.Reflection.AssemblyProductAttribute("DineDesk.DataAccess")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DineDesk.DataAccess")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

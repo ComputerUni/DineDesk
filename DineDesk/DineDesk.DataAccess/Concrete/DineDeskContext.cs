@@ -45,4 +45,5 @@ public class DineDeskContext(DbContextOptions options) : DbContext(options)
     public DbSet<Expense> Expenses { get; set; }
     public DbSet<MenuTable> MenuTables { get; set; }
     public DbSet<Basket> Baskets { get; set; }
+    public DbSet<Notification> Notifications { get; set; }
 }

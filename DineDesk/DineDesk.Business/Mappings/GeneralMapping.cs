@@ -7,6 +7,7 @@ using DineDesk.DTO.ContactDtos;
 using DineDesk.DTO.DiscountDtos;
 using DineDesk.DTO.ExpenseDtos;
 using DineDesk.DTO.FeatureDtos;
+using DineDesk.DTO.NotificationDtos;
 using DineDesk.DTO.OrderDetailDtos;
 using DineDesk.DTO.OrderDtos;
 using DineDesk.DTO.ProductDtos;
@@ -80,5 +81,10 @@ public class GeneralMapping : Profile
         CreateMap<Basket, ResultBasketDto>()
             .ForMember(dest => dest.ProductName, opt => opt.MapFrom(src => src.Product.Name))
             .ForMember(dest => dest.ImageUrl, opt => opt.MapFrom(src => src.Product.ImageUrl));
+
+        CreateMap<Notification, CreateNotificationDto>().ReverseMap();
+        CreateMap<Notification, UpdateNotificationDto>().ReverseMap();
+        CreateMap<Notification, ResultNotificationDto>().ReverseMap();
+        CreateMap<Notification, GetNotificationByIdDto>().ReverseMap();
     }
 }
