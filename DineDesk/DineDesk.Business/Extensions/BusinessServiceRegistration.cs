@@ -1,6 +1,8 @@
 ﻿using DineDesk.Business.Abstract;
 using DineDesk.Business.Concrete;
+using DineDesk.Business.Options;
 using FluentValidation;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using System.Reflection;
 
@@ -8,10 +10,11 @@ namespace DineDesk.Business.Extensions;
 
 public static class BusinessServiceRegistration
 {
-    public static void AddBusinessServices(this IServiceCollection services)
+    public static void AddBusinessServices(this IServiceCollection services, IConfiguration configuration)
     {
         services.AddAutoMapper(cfg => { }, Assembly.GetExecutingAssembly());
         services.AddValidatorsFromAssembly(Assembly.GetExecutingAssembly());
+        services.Configure<JwtOptions>(configuration.GetSection(nameof(JwtOptions)));
 
         services.AddScoped<IAboutService, AboutService>();
         services.AddScoped<IBookingService, BookingService>();
@@ -29,5 +32,7 @@ public static class BusinessServiceRegistration
         services.AddScoped<IMenuTableService, MenuTableService>();
         services.AddScoped<IBasketService, BasketService>();
         services.AddScoped<INotificationService, NotificationService>();
+        services.AddScoped<ITokenService, TokenService>();
+        
     }
 }

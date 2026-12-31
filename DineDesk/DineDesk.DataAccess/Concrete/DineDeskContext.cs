@@ -1,16 +1,29 @@
 ﻿using DineDesk.Entity.Common;
 using DineDesk.Entity.Entities;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using System.Reflection;
 
 namespace DineDesk.DataAccess.Concrete;
 
-public class DineDeskContext(DbContextOptions options) : DbContext(options)
+public class DineDeskContext(DbContextOptions options) : IdentityDbContext<AppUser, AppRole, int>(options)
 {
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
+
+        modelBuilder.Entity<Message>()
+            .HasOne(m => m.Sender)
+            .WithMany(u => u.SentMessages)
+            .HasForeignKey(m => m.SenderId)
+            .OnDelete(DeleteBehavior.Restrict);
+
+        modelBuilder.Entity<Message>()
+            .HasOne(m => m.Receiver)
+            .WithMany(u => u.ReceivedMessages)
+            .HasForeignKey(m => m.ReceiverId)
+            .OnDelete(DeleteBehavior.Restrict);
 
         modelBuilder.Entity<Expense>()
             .ToTable(tb => tb.UseSqlOutputClause(false));
@@ -46,4 +59,5 @@ public class DineDeskContext(DbContextOptions options) : DbContext(options)
     public DbSet<MenuTable> MenuTables { get; set; }
     public DbSet<Basket> Baskets { get; set; }
     public DbSet<Notification> Notifications { get; set; }
+    public DbSet<Message> Messages { get; set; }
 }
