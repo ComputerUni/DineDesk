@@ -1,0 +1,61 @@
+﻿@model CreateNotificationDto
+
+@{
+    ViewData["Title"] = "Yeni Bildirim Girişi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Bildirim İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <form method="post">
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="card-title">Yeni Bildirim Girişi</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-group">
+                                <label asp-for="Type">Bildirim Türü</label>
+                                <select class="form-control" asp-for="Type">
+                                    <option value="notif-icon notif-primary">Mavi (notif-icon notif-primary)</option>
+                                    <option value="notif-icon notif-success">Yeşil (notif-icon notif-success)</option>
+                                    <option value="notif-icon notif-danger">Kırmızı (notif-icon notif-danger)</option>
+                                    <option value="notif-icon notif-warning">Sarı (notif-icon notif-warning)</option>
+                                    <option value="notif-icon notif-info">Turkuaz (notif-icon notif-info)</option>
+                                </select>
+                                <span asp-validation-for="Type" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Icon">Bildirim İkonu</label>
+                                <select class="form-control" asp-for="Icon">
+                                    <option value="la la-user-plus">Yeni Kullanıcı / Rezervasyon (la la-user-plus)</option>
+                                    <option value="la la-comment">Yorum / Mesaj (la la-comment)</option>
+                                    <option value="la la-heart">Beğeni (la la-heart)</option>
+                                    <option value="la la-shopping-cart">Sipariş / Sepet (la la-shopping-cart)</option>
+                                    <option value="la la-bell">Genel Bildirim (la la-bell)</option>
+                                    <option value="la la-exclamation-triangle">Uyarı (la la-exclamation-triangle)</option>
+                                </select>
+                                <span asp-validation-for="Icon" class="text-danger"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label asp-for="Description">Açıklama</label>
+                                <textarea rows="3" class="form-control" asp-for="Description" placeholder="Bildirim açıklamasını giriniz..."></textarea>
+                                <span asp-validation-for="Description" class="text-danger"></span>
+                            </div>
+                        </div>
+                        <div class="card-action">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="la la-check"></i> Bildirimi Ekle
+                            </button>
+                            <a href="/Notification/Index" class="btn btn-outline-secondary ml-2">İptal</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

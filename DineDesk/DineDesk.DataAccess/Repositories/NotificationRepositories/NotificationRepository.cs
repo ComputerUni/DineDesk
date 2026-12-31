@@ -16,4 +16,16 @@ public class NotificationRepository(DineDeskContext context) : GenericRepository
     {
         return await context.Notifications.Where(x => x.Status == false).CountAsync();
     }
+
+    public async Task NotificationStatusChangeToFalse(int id)
+    {
+        var value = await context.Notifications.FindAsync(id);
+        value.Status = false;
+    }
+
+    public async Task NotificationStatusChangeToTrue(int id)
+    {
+        var value = await context.Notifications.FindAsync(id);
+        value.Status = true;
+    }
 }

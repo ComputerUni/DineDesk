@@ -136,6 +136,9 @@ namespace DineDesk.WebApi.Hubs
         {
             var value = await _notificationService.NotificationCountByStatusFalse();
             await Clients.All.SendAsync("ReceiveNotificationCountByFalse", value);
+
+            var notificationListByFalse = await _notificationService.GetAllNotificationByFalse();
+            await Clients.All.SendAsync("ReceiveNotificationListByFalse", notificationListByFalse);
         }
 
 

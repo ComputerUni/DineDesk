@@ -49,6 +49,20 @@ public class NotificationService(INotificationRepository _repository, IUnitOfWor
         return await _repository.NotificationCountByStatusFalse();
     }
 
+    public async Task<BaseResult<object>> NotificationStatusChangeToFalse(int id)
+    {
+        await _repository.NotificationStatusChangeToFalse(id);
+        var result = await _unitOfWork.SaveChangesAsync();
+        return BaseResult<object>.Success("Bildirim okunmadı olarak işaretlendi");
+    }
+
+    public async Task<BaseResult<object>> NotificationStatusChangeToTrue(int id)
+    {
+        await _repository.NotificationStatusChangeToTrue(id);
+        var result = await _unitOfWork.SaveChangesAsync();
+        return BaseResult<object>.Success("Bildirim okundu olarak işaretlendi");
+    }
+
     public async Task<BaseResult<object>> UpdateAsync(Notification entity)
     {
         var notification = await _repository.GetByIdAsync(entity.Id);

@@ -1,0 +1,91 @@
+﻿@model List<ResultNotificationDto>
+
+@{
+    ViewData["Title"] = "Bildirim Listesi";
+    Layout = "~/Views/AdminLayout/Index.cshtml";
+    int count = 0;
+}
+
+<div class="content">
+    <div class="container-fluid">
+        <h4 class="page-title">Bildirim İşlemleri</h4>
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <div class="card-title mb-0">Bildirim Listesi</div>
+                        <a href="/Notification/CreateNotification" class="btn btn-outline-primary btn-sm">
+                            <i class="la la-plus"></i> Yeni Bildirim Girişi
+                        </a>
+                    </div>
+                    <div class="card-body">
+                        <div class="card-sub">
+                            Bildirim ile ilgili işlemlerinizi aşağıdan gerçekleştirebilirsiniz.
+                        </div>
+
+                        @if (Model == null || !Model.Any())
+                        {
+                            <div class="alert alert-warning mt-3" role="alert">
+                                Henüz kayıtlı bir bildirim bulunmamaktadır. Sağ üstteki <strong>Yeni Bildirim Girişi</strong> butonundan ekleyebilirsiniz.
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="table-responsive">
+                                <table class="table table-hover mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">#</th>
+                                            <th scope="col">Tür &amp; İkon</th>
+                                            <th scope="col">Açıklama</th>
+                                            <th scope="col">Tarih</th>
+                                            <th scope="col">İşlemler</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        @foreach (var item in Model)
+                                        {
+                                            count++;
+                                            <tr>
+                                                <td>@count</td>
+                                                <td>
+                                                    <span class="@item.Type p-2 rounded d-inline-flex align-items-center justify-content-center" style="width: 34px; height: 34px;">
+                                                        <i class="@item.Icon"></i>
+                                                    </span>
+                                                    <small class="text-muted ml-2">@item.Type</small>
+                                                </td>
+                                                <td><strong>@item.Description</strong></td>
+                                                <td>@item.Date.ToString("dd.MM.yyyy HH:mm")</td>
+                                                <td>
+                                                    @if (!item.Status)
+                                                    {
+                                                        <a href="/Notification/NotificationStatusChangeToTrue/@item.Id" class="btn btn-outline-success btn-round btn-sm mr-1">
+                                                            <i class="la la-check"></i> Okundu Yap
+                                                        </a>
+                                                    }
+                                                    else
+                                                    {
+                                                        <a href="/Notification/NotificationStatusChangeToFalse/@item.Id" class="btn btn-outline-secondary btn-round btn-sm mr-1">
+                                                            <i class="la la-eye-slash"></i> Okunmadı Yap
+                                                        </a>
+                                                    }
+
+                                                    <a href="/Notification/DeleteNotification/@item.Id" class="btn btn-outline-danger btn-round btn-sm mr-1">
+                                                        <i class="la la-trash"></i> Sil
+                                                    </a>
+                                                    <a href="/Notification/UpdateNotification/@item.Id" class="btn btn-outline-warning btn-round btn-sm">
+                                                        <i class="la la-edit"></i> Güncelle
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
