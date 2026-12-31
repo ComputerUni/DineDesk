@@ -130,8 +130,6 @@ namespace DineDesk.WebApi.Hubs
             var values = await _bookingService.GetAllAsync();
             await Clients.All.SendAsync("ReceiveBookingList", values);
         }
-
-
         public async Task SendNotification()
         {
             var value = await _notificationService.NotificationCountByStatusFalse();
@@ -139,6 +137,12 @@ namespace DineDesk.WebApi.Hubs
 
             var notificationListByFalse = await _notificationService.GetAllNotificationByFalse();
             await Clients.All.SendAsync("ReceiveNotificationListByFalse", notificationListByFalse);
+        }
+
+        public async Task GetMenuTableStatus()
+        {
+            var value = await _menuTableService.GetAllAsync();
+            await Clients.All.SendAsync("ReceiveMenuTableStatus", value);
         }
 
 

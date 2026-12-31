@@ -10,8 +10,84 @@
 
 <link href="~/css/table-status.css" rel="stylesheet" />
 
+<script src="~/lib/jquery/dist/jquery.min.js"></script>
+<script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="~/js/site.js" asp-append-version="true"></script>
+<script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+
+
+
 <div class="content" style="min-height: calc(100vh - 135px);">
     <div class="container-fluid">
+
+        <script type="text/javascript">
+
+            $(document).ready(() => {
+
+                var connection = new signalR.HubConnectionBuilder().withUrl("https://localhost:7088/DineDeskHub").build();
+                $("#connstatus").text(connection.state);
+                connection.start().then(() => {
+                    $("#connstatus").text(connection.state);
+                    setInterval(() => {
+                        connection.invoke("GetMenuTableStatus");
+                    }, 1000);
+                }).catch((err) => { console.log(err) });
+
+                connection.on("ReceiveMenuTableStatus", (value) => {
+                    console.log(value);
+                    var list = value.data || [];
+                    let tableHtml = "";
+                    let activeCount = 0;
+                    let passiveCount = 0;
+                    $.each(list, (index, item) => {
+                        if (item.status) {
+                            activeCount++;
+                        } else {
+                            passiveCount++;
+                        }
+
+                        let stateClass = item.status ? "table-occupied" : "table-available";
+                        let stateLabel = item.status ? "Dolu Masa" : "Boş Masa";
+
+
+                        tableHtml += `<div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                                                                <div class="table-widget-card ${stateClass}">
+                                                                    <a href="/MenuTable/GetMenuTableWithBasketsById/${item.id}" class="table-widget-link">
+                                                                        <div class="mini-dining-wrapper">
+                                                                            <div class="mini-chair top-left"></div>
+                                                                            <div class="mini-chair top-right"></div>
+                                                                            <div class="mini-chair bottom-left"></div>
+                                                                            <div class="mini-chair bottom-right"></div>
+                                                                            <div class="mini-chair left"></div>
+                                                                            <div class="mini-chair right"></div>
+
+                                                                            <div class="mini-dining-table">
+                                                                                <div class="mini-table-title">${item.name}</div>
+                                                                                <span class="mini-status-badge">${stateLabel}</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </a>
+
+                                                                    <div class="d-flex justify-content-center align-items-center mt-2 pt-2 border-top w-100">
+                                                                        <a href="/MenuTable/GetMenuTableWithBasketsById/${item.id}" class="small text-primary font-weight-bold mr-3">
+                                                                            <i class="la la-shopping-cart"></i> Adisyon
+                                                                        </a>
+                                                                        <a href="/MenuTable/UpdateMenuTable/${item.id}" class="small text-muted">
+                                                                            <i class="la la-edit"></i> Düzenle
+                                                                        </a>
+                                                                    </div>
+                                                                </div>
+                                                            </div>`
+                    });
+
+                    $("#menuTableList").html(tableHtml);
+                    $("#activeTableCount").text(`Dolu / Aktif: ${activeCount}`);
+                    $("#passiveTableCount").text(`Boş / Pasif: ${passiveCount}`);
+                });
+            });
+
+        </script>
+
         <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
             <div>
                 <h4 class="page-title mb-1">Canlı Masa Durumları</h4>
@@ -19,8 +95,8 @@
             </div>
 
             <div class="d-flex align-items-center mt-2 mt-md-0">
-                <span class="badge badge-danger px-3 py-2 mr-2">Dolu / Aktif: @activeCount</span>
-                <span class="badge badge-success px-3 py-2 mr-3">Boş / Pasif: @passiveCount</span>
+                <span class="badge badge-danger px-3 py-2 mr-2" id="activeTableCount">Dolu / Aktif: </span>
+                <span class="badge badge-success px-3 py-2 mr-3" id="passiveTableCount">Boş / Pasif: </span>
                 <a href="/MenuTable/Index" class="btn btn-outline-secondary btn-sm">
                     <i class="la la-list"></i> Liste Görünümü
                 </a>
@@ -35,42 +111,7 @@
         }
         else
         {
-            <div class="row">
-                @foreach (var item in tables)
-                {
-                    var stateClass = item.Status ? "table-occupied" : "table-available";
-                    var stateLabel = item.Status ? "Dolu Masa" : "Boş Masa";
-
-                    <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
-                        <div class="table-widget-card @stateClass">
-                            <a href="/MenuTable/GetMenuTableWithBasketsById/@item.Id" class="table-widget-link">
-                                <div class="mini-dining-wrapper">
-                                    <div class="mini-chair top-left"></div>
-                                    <div class="mini-chair top-right"></div>
-                                    <div class="mini-chair bottom-left"></div>
-                                    <div class="mini-chair bottom-right"></div>
-                                    <div class="mini-chair left"></div>
-                                    <div class="mini-chair right"></div>
-
-                                    <div class="mini-dining-table">
-                                        <div class="mini-table-title">@item.Name</div>
-                                        <span class="mini-status-badge">@stateLabel</span>
-                                    </div>
-                                </div>
-                            </a>
-
-                            <div class="d-flex justify-content-center align-items-center mt-2 pt-2 border-top w-100">
-                                <a href="/MenuTable/GetMenuTableWithBasketsById/@item.Id" class="small text-primary font-weight-bold mr-3">
-                                    <i class="la la-shopping-cart"></i> Adisyon
-                                </a>
-                                <a href="/MenuTable/UpdateMenuTable/@item.Id" class="small text-muted">
-                                    <i class="la la-edit"></i> Düzenle
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                }
-            </div>
+            <div class="row" id="menuTableList"></div>
         }
     </div>
 </div>
