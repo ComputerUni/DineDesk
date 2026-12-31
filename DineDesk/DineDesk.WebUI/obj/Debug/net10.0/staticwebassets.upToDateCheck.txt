@@ -102,6 +102,7 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\jquery-vali
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\plugin\jquery-mapael\maps\usa_states.js
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\css\table-detail.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\tables.html
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
@@ -112,6 +113,7 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\plugin\jquery-mapael\maps\france_departments.min.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\css\table-status.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
 wwwroot\Ready-Bootstrap-Dashboard-master\LICENSE
 wwwroot\Ready-Bootstrap-Dashboard-master\README.md
@@ -191,6 +193,8 @@ wwwroot\Ready-Bootstrap-Dashboard-master\notifications.html
 wwwroot\Ready-Bootstrap-Dashboard-master\tables.html
 wwwroot\Ready-Bootstrap-Dashboard-master\typography.html
 wwwroot\css\site.css
+wwwroot\css\table-detail.css
+wwwroot\css\table-status.css
 wwwroot\favicon.ico
 wwwroot\feane-1.0.0\about.html
 wwwroot\feane-1.0.0\book.html

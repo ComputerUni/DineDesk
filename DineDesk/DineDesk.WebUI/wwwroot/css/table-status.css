@@ -1,0 +1,144 @@
+﻿.table-widget-link {
+    text-decoration: none !important;
+    color: inherit;
+    display: block;
+}
+
+.table-widget-card {
+    background: #f4f5f7;
+    border: 1px solid #e3e6ec;
+    border-radius: 16px;
+    padding: 24px 16px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .table-widget-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    }
+
+.mini-dining-wrapper {
+    position: relative;
+    width: 210px;
+    height: 155px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.mini-dining-table {
+    width: 154px;
+    height: 96px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    padding: 8px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+    transition: all 0.2s ease;
+}
+
+.table-occupied .mini-dining-table {
+    background: #fdecea;
+    border: 2.5px solid #e74c3c;
+}
+
+.table-occupied .mini-chair {
+    background: #fadbd8;
+    border-color: #e74c3c;
+}
+
+.table-occupied .mini-status-badge {
+    background: #e74c3c;
+    color: #ffffff;
+}
+
+.table-available .mini-dining-table {
+    background: #eafaf1;
+    border: 2.5px solid #2ecc71;
+}
+
+.table-available .mini-chair {
+    background: #d4efdf;
+    border-color: #2ecc71;
+}
+
+.table-available .mini-status-badge {
+    background: #2ecc71;
+    color: #ffffff;
+}
+
+.mini-table-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 135px;
+}
+
+.mini-status-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.3px;
+}
+
+.mini-chair {
+    position: absolute;
+    border: 1.5px solid #cbd2d9;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+    .mini-chair.top-left {
+        width: 40px;
+        height: 16px;
+        top: 8px;
+        left: 48px;
+    }
+
+    .mini-chair.top-right {
+        width: 40px;
+        height: 16px;
+        top: 8px;
+        right: 48px;
+    }
+
+    .mini-chair.bottom-left {
+        width: 40px;
+        height: 16px;
+        bottom: 8px;
+        left: 48px;
+    }
+
+    .mini-chair.bottom-right {
+        width: 40px;
+        height: 16px;
+        bottom: 8px;
+        right: 48px;
+    }
+
+    .mini-chair.left {
+        width: 16px;
+        height: 40px;
+        left: 6px;
+        top: 57px;
+    }
+
+    .mini-chair.right {
+        width: 16px;
+        height: 40px;
+        right: 6px;
+        top: 57px;
+    }

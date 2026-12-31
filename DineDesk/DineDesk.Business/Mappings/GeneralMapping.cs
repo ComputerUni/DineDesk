@@ -7,6 +7,7 @@ using DineDesk.DTO.ContactDtos;
 using DineDesk.DTO.DiscountDtos;
 using DineDesk.DTO.ExpenseDtos;
 using DineDesk.DTO.FeatureDtos;
+using DineDesk.DTO.MenuTableDtos;
 using DineDesk.DTO.NotificationDtos;
 using DineDesk.DTO.OrderDetailDtos;
 using DineDesk.DTO.OrderDtos;
@@ -86,5 +87,10 @@ public class GeneralMapping : Profile
         CreateMap<Notification, UpdateNotificationDto>().ReverseMap();
         CreateMap<Notification, ResultNotificationDto>().ReverseMap();
         CreateMap<Notification, GetNotificationByIdDto>().ReverseMap();
+
+        CreateMap<MenuTable, CreateMenuTableDto>().ReverseMap();
+        CreateMap<MenuTable, UpdateMenuTableDto>().ReverseMap();
+        CreateMap<MenuTable, ResultMenuTableDto>().ReverseMap();
+        CreateMap<MenuTable, GetMenuTableByIdDto>().ReverseMap();
     }
 }

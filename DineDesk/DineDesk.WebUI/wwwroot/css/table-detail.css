@@ -1,0 +1,142 @@
+﻿.table-stage {
+    background: #f4f5f7;
+    border: 1px solid #e3e6ec;
+    border-radius: 16px;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 40px 20px;
+}
+
+.dining-wrapper {
+    position: relative;
+    width: 280px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dining-table {
+    width: 210px;
+    height: 135px;
+    background: #ffffff;
+    border: 3px solid #cbd2d9; 
+    border-radius: 26px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    padding: 12px;
+    text-align: center;
+}
+
+.dining-table-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 4px;
+}
+
+.dining-table-badge {
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.table-occupied .dining-table {
+    border-color: #e74c3c;
+}
+
+.table-occupied .dining-table-badge {
+    background-color: #fdecea;
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+}
+
+.table-available .dining-table {
+    border-color: #2ecc71;
+}
+
+.table-available .dining-table-badge {
+    background-color: #eafaf1;
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+}
+
+.chair {
+    position: absolute;
+    background: #ffffff;
+    border: 2px solid #cbd2d9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+    z-index: 1;
+}
+
+    .chair.top-left {
+        width: 54px;
+        height: 22px;
+        top: 12px;
+        left: 65px;
+    }
+
+    .chair.top-right {
+        width: 54px;
+        height: 22px;
+        top: 12px;
+        right: 65px;
+    }
+
+    .chair.bottom-left {
+        width: 54px;
+        height: 22px;
+        bottom: 12px;
+        left: 65px;
+    }
+
+    .chair.bottom-right {
+        width: 54px;
+        height: 22px;
+        bottom: 12px;
+        right: 65px;
+    }
+
+    .chair.left {
+        width: 22px;
+        height: 54px;
+        left: 6px;
+        top: 83px;
+    }
+
+    .chair.right {
+        width: 22px;
+        height: 54px;
+        right: 6px;
+        top: 83px;
+    }
+
+.receipt-card {
+    background: #ffffff;
+    border: 1px solid #e3e6ec;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.receipt-header {
+    background: #f8f9fa;
+    border-bottom: 2px dashed #dee2e6;
+    padding: 18px 22px;
+}
+
+.receipt-footer {
+    background: #f8f9fa;
+    border-top: 2px dashed #dee2e6;
+    padding: 16px 22px;
+}

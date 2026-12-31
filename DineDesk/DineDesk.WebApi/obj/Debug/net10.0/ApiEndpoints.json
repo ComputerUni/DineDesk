@@ -669,6 +669,96 @@
   },
   {
     "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "MenuTableList",
+    "RelativePath": "api/MenuTables",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "CreateMenuTable",
+    "RelativePath": "api/MenuTables",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DineDesk.DTO.MenuTableDtos.CreateMenuTableDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "UpdateMenuTable",
+    "RelativePath": "api/MenuTables",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "DineDesk.DTO.MenuTableDtos.UpdateMenuTableDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "GetMenuTable",
+    "RelativePath": "api/MenuTables/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "DeleteMenuTable",
+    "RelativePath": "api/MenuTables/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
+    "Method": "GetMenuTableWithBasketsById",
+    "RelativePath": "api/MenuTables/GetMenuTableWithBasketsById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MenuTablesController",
     "Method": "GetMenuTableCount",
     "RelativePath": "api/MenuTables/MenuTableCount",
     "HttpMethod": "GET",

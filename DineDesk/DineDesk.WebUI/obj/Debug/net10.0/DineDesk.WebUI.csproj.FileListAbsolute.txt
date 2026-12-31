@@ -168,3 +168,5 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compr
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\p99w4bxvsv-{0}-95dnrx32fu-95dnrx32fu.gz
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\bf3x6v7vly-{0}-0h1hq80lqs-0h1hq80lqs.gz
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\nv951d3icz-{0}-ar6op5pqch-ar6op5pqch.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\us9gm61yyx-{0}-439hqkvdvm-439hqkvdvm.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\z73z215dmj-{0}-61msslqaw0-61msslqaw0.gz
