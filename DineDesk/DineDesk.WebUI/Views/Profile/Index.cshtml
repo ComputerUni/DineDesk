@@ -1,0 +1,162 @@
+﻿@model UpdateProfileDto
+@{
+    ViewData["Title"] = "Profilim";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - DineDesk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/auth.css" asp-append-version="true" />
+</head>
+<body class="dd-auth-body min-h-screen w-full flex flex-col">
+
+    <header class="w-full border-b border-gray-800/80 px-6 sm:px-10 lg:px-16 py-5">
+        <div class="w-full flex items-center justify-between">
+            <a asp-controller="Default" asp-action="Index" class="dd-brand-font text-2xl font-bold text-gray-100 inline-flex items-center gap-2.5">
+                <i class="fa-solid fa-utensils text-amber-500"></i>
+                <span>Dine<span class="text-amber-500">Desk</span></span>
+            </a>
+
+            <a asp-controller="Default" asp-action="Index" class="text-xs sm:text-sm font-medium text-gray-300 hover:text-amber-400 border border-gray-700 rounded-xl px-4 py-2.5 transition">
+                <i class="fa-solid fa-arrow-left mr-2"></i>Ana Sayfaya Dön
+            </a>
+        </div>
+    </header>
+
+    <main class="w-full flex-1 px-6 sm:px-10 lg:px-16 py-8 sm:py-10">
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="mb-6 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-5 py-3.5 text-sm text-emerald-300 flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>@TempData["SuccessMessage"]</span>
+            </div>
+        }
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="mb-6 rounded-xl border border-red-500/40 bg-red-500/10 px-5 py-3.5 text-sm text-red-300 flex items-center gap-2.5">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <span>@TempData["ErrorMessage"]</span>
+            </div>
+        }
+
+        <div asp-validation-summary="All"
+             class="mb-6 rounded-xl border border-red-500/40 bg-red-500/10 px-5 py-3.5 text-sm text-red-300"
+             style="@(ViewData.ModelState.ErrorCount > 0 ? "" : "display:none;")"></div>
+
+        <div class="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+            <div class="lg:col-span-7 dd-card rounded-2xl p-6 sm:p-10 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-4 pb-6 mb-7 border-b border-gray-800">
+                        <div class="relative w-16 h-16 shrink-0">
+                            <img id="avatarPreview"
+                                 src="@(string.IsNullOrWhiteSpace(Model?.ImageUrl) ? "" : Model.ImageUrl)"
+                                 alt="Profil Fotoğrafı"
+                                 class="w-16 h-16 rounded-full object-cover border-2 border-amber-500/50 @(string.IsNullOrWhiteSpace(Model?.ImageUrl) ? "hidden" : "")" />
+                            <div id="avatarPlaceholder"
+                                 class="w-16 h-16 rounded-full bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl font-bold @(string.IsNullOrWhiteSpace(Model?.ImageUrl) ? "" : "hidden")">
+                                <i class="fa-solid fa-user-pen"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h1 class="text-lg font-semibold text-gray-100">Hesap Bilgilerim</h1>
+                            <p class="text-sm text-gray-400">Kişisel bilgilerinizi buradan güncelleyebilirsiniz.</p>
+                        </div>
+                    </div>
+
+                    <form id="updateProfileForm" asp-action="UpdateProfile" method="post" class="space-y-5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label asp-for="Name" class="block text-xs font-medium text-gray-400 mb-2">Ad</label>
+                                <input asp-for="Name" class="dd-input w-full rounded-xl px-4 py-3 text-sm" required />
+                            </div>
+                            <div>
+                                <label asp-for="Surname" class="block text-xs font-medium text-gray-400 mb-2">Soyad</label>
+                                <input asp-for="Surname" class="dd-input w-full rounded-xl px-4 py-3 text-sm" required />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label asp-for="PhoneNumber" class="block text-xs font-medium text-gray-400 mb-2">Telefon Numarası</label>
+                            <input asp-for="PhoneNumber" class="dd-input w-full rounded-xl px-4 py-3 text-sm" placeholder="05XX XXX XX XX" />
+                        </div>
+
+                        <div>
+                            <label asp-for="ImageUrl" class="block text-xs font-medium text-gray-400 mb-2">Profil Fotoğrafı URL</label>
+                            <input asp-for="ImageUrl"
+                                   id="imageUrlInput"
+                                   class="dd-input w-full rounded-xl px-4 py-3 text-sm"
+                                   placeholder="https://..."
+                                   oninput="previewAvatar(this.value)" />
+                        </div>
+                    </form>
+                </div>
+
+                <button type="submit" form="updateProfileForm" class="dd-btn-gold w-full rounded-xl py-3.5 text-sm font-semibold mt-8 cursor-pointer">
+                    <i class="fa-solid fa-floppy-disk mr-2"></i>Değişiklikleri Kaydet
+                </button>
+            </div>
+
+            <div class="lg:col-span-5 dd-card rounded-2xl p-6 sm:p-10 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-4 pb-6 mb-7 border-b border-gray-800">
+                        <div class="w-16 h-16 rounded-full bg-amber-500/15 text-amber-400 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-lg font-semibold text-gray-100">Güvenlik & Şifre</h2>
+                            <p class="text-sm text-gray-400">Hesap şifrenizi yenileyin.</p>
+                        </div>
+                    </div>
+
+                    <form id="changePasswordForm" asp-action="ChangePassword" method="post" class="space-y-5">
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-2">Mevcut Şifre</label>
+                            <input name="CurrentPassword" type="password" class="dd-input w-full rounded-xl px-4 py-3 text-sm" placeholder="••••••••" required />
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-2">Yeni Şifre</label>
+                            <input name="NewPassword" type="password" class="dd-input w-full rounded-xl px-4 py-3 text-sm" placeholder="••••••••" required />
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-medium text-gray-400 mb-2">Yeni Şifre Tekrar</label>
+                            <input name="ConfirmNewPassword" type="password" class="dd-input w-full rounded-xl px-4 py-3 text-sm" placeholder="••••••••" required />
+                        </div>
+                    </form>
+                </div>
+
+                <button type="submit" form="changePasswordForm" class="w-full rounded-xl py-3.5 text-sm font-semibold border border-amber-500/50 text-amber-400 hover:bg-amber-500 hover:text-white transition mt-8 cursor-pointer">
+                    <i class="fa-solid fa-key mr-2"></i>Şifreyi Güncelle
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <script>
+        function previewAvatar(url) {
+            const img = document.getElementById('avatarPreview');
+            const placeholder = document.getElementById('avatarPlaceholder');
+            const trimmed = url.trim();
+
+            if (trimmed) {
+                img.src = trimmed;
+                img.classList.remove('hidden');
+                placeholder.classList.add('hidden');
+            } else {
+                img.classList.add('hidden');
+                placeholder.classList.remove('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
