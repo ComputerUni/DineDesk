@@ -3,16 +3,35 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BURHAN\\AppData\\Roaming\\Microsoft\\UserSecrets\\675a7915-d008-4fab-9afc-2a52e1af01c0\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\extensions\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\extensions\\businessserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\controllers\\authscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\controllers\\authscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\abstract\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\abstract\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\seeddata\\identityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\seeddata\\identityseed.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\concrete\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\concrete\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.webapi\\extensions\\webapiserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A8265502-90B1-20E8-E540-31C1A6424456}|DineDesk.WebApi\\DineDesk.WebApi.csproj|solutionrelative:dinedesk.webapi\\extensions\\webapiserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|c:\\users\\burhan\\desktop\\dinedesk\\dinedesk\\dinedesk.business\\helpers\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D608FAFE-D05D-5632-E16F-4A5C29F9D312}|DineDesk.Business\\DineDesk.Business.csproj|solutionrelative:dinedesk.business\\helpers\\emailtemplates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +41,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 602,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -46,49 +65,113 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "WebApiServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Extensions\\WebApiServiceRegistration.cs",
-              "RelativeDocumentMoniker": "DineDesk.WebApi\\Extensions\\WebApiServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Extensions\\WebApiServiceRegistration.cs",
-              "RelativeToolTip": "DineDesk.WebApi\\Extensions\\WebApiServiceRegistration.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAADEAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "DineDesk.WebApi\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "DineDesk.WebApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2027-01-01T15:49:19.307Z",
+              "WhenOpened": "2027-01-01T17:27:36.885Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\AppData\\Roaming\\Microsoft\\UserSecrets\\675a7915-d008-4fab-9afc-2a52e1af01c0\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\675a7915-d008-4fab-9afc-2a52e1af01c0\\secrets.json",
+              "ToolTip": "C:\\Users\\BURHAN\\AppData\\Roaming\\Microsoft\\UserSecrets\\675a7915-d008-4fab-9afc-2a52e1af01c0\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\675a7915-d008-4fab-9afc-2a52e1af01c0\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2027-01-01T17:26:54.979Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BusinessServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "RelativeToolTip": "DineDesk.Business\\Extensions\\BusinessServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T17:09:13.267Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthsController.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\AuthsController.cs",
+              "RelativeDocumentMoniker": "DineDesk.WebApi\\Controllers\\AuthsController.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Controllers\\AuthsController.cs",
+              "RelativeToolTip": "DineDesk.WebApi\\Controllers\\AuthsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T16:58:21.432Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IUserService.cs",
+              "RelativeDocumentMoniker": "DineDesk.Business\\Abstract\\IUserService.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Abstract\\IUserService.cs",
+              "RelativeToolTip": "DineDesk.Business\\Abstract\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T16:55:07.119Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "DineDesk.WebApi\\Program.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\Program.cs",
+              "RelativeToolTip": "DineDesk.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T16:53:08.254Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IdentitySeed.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\SeedData\\IdentitySeed.cs",
+              "RelativeDocumentMoniker": "DineDesk.WebApi\\SeedData\\IdentitySeed.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\SeedData\\IdentitySeed.cs",
+              "RelativeToolTip": "DineDesk.WebApi\\SeedData\\IdentitySeed.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T16:48:05.44Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "UserService.cs",
               "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\UserService.cs",
               "RelativeDocumentMoniker": "DineDesk.Business\\Concrete\\UserService.cs",
               "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Concrete\\UserService.cs",
               "RelativeToolTip": "DineDesk.Business\\Concrete\\UserService.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowDMAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAAALYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2027-01-01T15:28:04.173Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 602,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "EmailTemplates.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Helpers\\EmailTemplates.cs",
-              "RelativeDocumentMoniker": "DineDesk.Business\\Helpers\\EmailTemplates.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.Business\\Helpers\\EmailTemplates.cs",
-              "RelativeToolTip": "DineDesk.Business\\Helpers\\EmailTemplates.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2027-01-01T15:33:00.854Z",
+              "WhenOpened": "2027-01-01T16:28:15.219Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

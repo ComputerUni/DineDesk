@@ -59,9 +59,24 @@ public class UserService(UserManager<AppUser> _userManager, ITokenService _token
         return BaseResult<object>.Success("Şifre sıfırlama kodu e-posta adresinize gönderildi.");
     }
 
-    public Task<BaseResult<UserProfileDto>> GetProfileAsync(int userId)
+    public async Task<BaseResult<UserProfileDto>> GetProfileAsync(int userId)
     {
-        throw new NotImplementedException();
+        var user = await _userManager.FindByIdAsync(userId.ToString());
+        if(user is null)
+        {
+            return BaseResult<UserProfileDto>.Fail("Kullanıcı bulunamadı.");
+        }
+        var profile = new UserProfileDto
+        {
+            Id = user.Id,
+            Name = user.Name,
+            Surname = user.Surname,
+            UserName = user.UserName,
+            Email = user.Email,
+            PhoneNumber = user.PhoneNumber,
+            ImageUrl = user.ImageUrl
+        };
+        return BaseResult<UserProfileDto>.Success(profile);
     }
 
     public async Task<BaseResult<string>> LoginAsync(LoginDto dto)
@@ -102,9 +117,19 @@ public class UserService(UserManager<AppUser> _userManager, ITokenService _token
         return BaseResult<object>.Success("Kayıt başarılı. Doğrulama kodu e-posta adresinize gönderildi.");
     }
 
-    public Task<BaseResult<object>> ResendEmailConfirmationAsync(string email)
+    public async Task<BaseResult<object>> ResendEmailConfirmationAsync(string email)
     {
-        throw new NotImplementedException();
+        var user = await _userManager.FindByEmailAsync(email);
+        if (user is null)
+        {
+            return BaseResult<object>.Fail("Bu e-posta adresine kayıtlı kullanıcı bulunamadı.");
+        }
+        if (user.EmailConfirmed)
+        {
+            return BaseResult<object>.Fail("Bu e-posta adresi zaten doğrulanmış.");
+        }
+        await SendEmailConfirmationCodeAsync(user);
+        return BaseResult<object>.Success("Doğrulama kodu e-posta adresinize tekrar gönderildi.");
     }
 
     public async Task<BaseResult<object>> ResetPasswordAsync(ResetPasswordDto dto)
@@ -129,9 +154,23 @@ public class UserService(UserManager<AppUser> _userManager, ITokenService _token
         return BaseResult<object>.Success("Parolanız başarıyla sıfırlandı.");
     }
 
-    public Task<BaseResult<string>> UpdateProfileAsync(int userId, UpdateProfileDto dto)
+    public async Task<BaseResult<string>> UpdateProfileAsync(int userId, UpdateProfileDto dto)
     {
-        throw new NotImplementedException();
+        var user = await _userManager.FindByIdAsync(userId.ToString());
+        if(user is null)
+        {
+            return BaseResult<string>.Fail("Kullanıcı bulunamadı.");
+        }
+        user.Name = dto.Name;
+        user.Surname = dto.Surname;
+        user.PhoneNumber = dto.PhoneNumber;
+        user.ImageUrl = dto.ImageUrl;
+        var result = await _userManager.UpdateAsync(user);
+        if(!result.Succeeded)
+        {
+            return BaseResult<string>.Fail(result.Errors);
+        }
+        return BaseResult<string>.Success("Profil bilgileriniz başarıyla güncellendi.");
     }
 
     private async Task SendEmailConfirmationCodeAsync(AppUser appUser)

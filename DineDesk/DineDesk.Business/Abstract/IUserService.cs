@@ -13,6 +13,6 @@ public interface IUserService
     Task<BaseResult<object>> ResetPasswordAsync(ResetPasswordDto dto);
     Task<BaseResult<object>> ChangePasswordAsync(int userId, ChangePasswordDto dto);
     Task<BaseResult<UserProfileDto>> GetProfileAsync(int userId);
-    Task<BaseResult<string>> UpdateProfileAsync(int userId, UpdateProfileDto);
+    Task<BaseResult<string>> UpdateProfileAsync(int userId, UpdateProfileDto dto);
 
 }

@@ -2,6 +2,7 @@ using DineDesk.Business.Extensions;
 using DineDesk.DataAccess.Extensions;
 using DineDesk.WebApi.Extensions;
 using DineDesk.WebApi.Hubs;
+using DineDesk.WebApi.SeedData;
 using Scalar.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,6 +20,7 @@ builder.Services.AddJwtAuthentication(builder.Configuration);
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+await IdentitySeed.SeedAsync(app.Services);
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
