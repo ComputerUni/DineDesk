@@ -1,4 +1,5 @@
 ﻿using FluentValidation.Results;
+using Microsoft.AspNetCore.Identity;
 
 namespace DineDesk.Business.Base;
 
@@ -41,6 +42,18 @@ public class BaseResult<T>
             {
                 PropertyName = x.PropertyName,
                 ErrorMessage = x.ErrorMessage
+            })
+        };
+    }
+
+    public static BaseResult<T> Fail(IEnumerable<IdentityError> identityErrors)
+    {
+        return new BaseResult<T>
+        {
+            Errors = identityErrors.Select(x => new
+            {
+                PropertyName = x.Code,
+                ErrorMessage = x.Description
             })
         };
     }

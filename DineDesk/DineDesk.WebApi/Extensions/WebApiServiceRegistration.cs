@@ -3,6 +3,7 @@ using DineDesk.DataAccess.Concrete;
 using DineDesk.Entity.Entities;
 using DineDesk.WebApi.Filters;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.IdentityModel.Tokens;
 using System.Security.Claims;
 using System.Text;
@@ -39,12 +40,14 @@ namespace DineDesk.WebApi.Extensions
             services.AddIdentity<AppUser, AppRole>(options =>
             {
                 options.User.RequireUniqueEmail = true;
+                options.SignIn.RequireConfirmedEmail = true;
                 options.Password.RequireDigit = true;
                 options.Password.RequireLowercase = true;
                 options.Password.RequireUppercase = true;
                 options.Password.RequireNonAlphanumeric = true;
                 options.Password.RequiredLength = 8;
-            }).AddEntityFrameworkStores<DineDeskContext>();
+            }).AddEntityFrameworkStores<DineDeskContext>()
+            .AddDefaultTokenProviders();
         }
 
         public static void AddJwtAuthentication(this IServiceCollection services, IConfiguration configuration)

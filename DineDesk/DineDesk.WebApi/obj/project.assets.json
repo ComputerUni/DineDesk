@@ -54,6 +54,19 @@
           }
         }
       },
+      "BouncyCastle.Cryptography/2.7.0": {
+        "type": "package",
+        "compile": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "FluentValidation/12.2.0": {
         "type": "package",
         "compile": {
@@ -93,6 +106,22 @@
         "runtime": {
           "lib/net6.0/Humanizer.dll": {
             "related": ".xml"
+          }
+        }
+      },
+      "MailKit/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "MimeKit.Core": "5.2.1"
+        },
+        "compile": {
+          "lib/net10.0/MailKit.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MailKit.dll": {
+            "related": ".dll.config;.pdb;.xml"
           }
         }
       },
@@ -166,7 +195,7 @@
           }
         }
       },
-      "Microsoft.Bcl.Cryptography/10.0.2": {
+      "Microsoft.Bcl.Cryptography/10.0.16": {
         "type": "package",
         "compile": {
           "lib/net10.0/Microsoft.Bcl.Cryptography.dll": {
@@ -949,6 +978,44 @@
           }
         }
       },
+      "MimeKit/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "MimeKit.Core": "5.2.1",
+          "MimeKit.Cryptography": "5.2.1"
+        }
+      },
+      "MimeKit.Core/5.2.1": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MimeKit.Core.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        }
+      },
+      "MimeKit.Cryptography/5.2.1": {
+        "type": "package",
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.7.0",
+          "MimeKit.Core": "5.2.1",
+          "System.Security.Cryptography.Pkcs": "10.0.16"
+        },
+        "compile": {
+          "lib/net10.0/MimeKit.Cryptography.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/MimeKit.Cryptography.dll": {
+            "related": ".dll.config;.pdb;.xml"
+          }
+        }
+      },
       "Mono.TextTemplating/3.0.0": {
         "type": "package",
         "dependencies": {
@@ -1187,7 +1254,7 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
-      "System.Security.Cryptography.Pkcs/10.0.13": {
+      "System.Security.Cryptography.Pkcs/10.0.16": {
         "type": "package",
         "compile": {
           "lib/net10.0/System.Security.Cryptography.Pkcs.dll": {
@@ -1233,7 +1300,9 @@
           "DineDesk.DTO": "1.0.0",
           "DineDesk.DataAccess": "1.0.0",
           "FluentValidation": "12.2.0",
-          "FluentValidation.DependencyInjectionExtensions": "12.2.0"
+          "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "MailKit": "5.2.1",
+          "MimeKit": "5.2.1"
         },
         "compile": {
           "bin/placeholder/DineDesk.Business.dll": {}
@@ -1348,6 +1417,26 @@
         "lib/netstandard2.0/Azure.Identity.xml"
       ]
     },
+    "BouncyCastle.Cryptography/2.7.0": {
+      "sha512": "U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw==",
+      "type": "package",
+      "path": "bouncycastle.cryptography/2.7.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "bouncycastle.cryptography.2.7.0.nupkg.sha512",
+        "bouncycastle.cryptography.nuspec",
+        "lib/net461/BouncyCastle.Cryptography.dll",
+        "lib/net461/BouncyCastle.Cryptography.xml",
+        "lib/net6.0/BouncyCastle.Cryptography.dll",
+        "lib/net6.0/BouncyCastle.Cryptography.xml",
+        "lib/netstandard2.0/BouncyCastle.Cryptography.dll",
+        "lib/netstandard2.0/BouncyCastle.Cryptography.xml",
+        "packageIcon.png"
+      ]
+    },
     "FluentValidation/12.2.0": {
       "sha512": "DR3lFbdnKucaaj1/8zMNOACMz/64igzox1yVZSFVsLxYB5mxAB+wFP1WZ8fjwrZnbU1KA1DoMzHKYKxUfuZ4wQ==",
       "type": "package",
@@ -1394,6 +1483,47 @@
         "lib/netstandard2.0/Humanizer.dll",
         "lib/netstandard2.0/Humanizer.xml",
         "logo.png"
+      ]
+    },
+    "MailKit/5.2.1": {
+      "sha512": "z9+SvfkJUUMVZLJNZAFcNX/LXmaVpTui96o0CqNS+4oIh+hU0jlZMqLxpMxoAwwcrYYA6iWZNAmY7ZcAHbY6bQ==",
+      "type": "package",
+      "path": "mailkit/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/ExchangeOAuth2.md",
+        "docs/FAQ.md",
+        "docs/GMailOAuth2.md",
+        "docs/PortingGuide.md",
+        "docs/README.md",
+        "icons/mailkit-50.png",
+        "lib/net10.0/MailKit.dll",
+        "lib/net10.0/MailKit.dll.config",
+        "lib/net10.0/MailKit.pdb",
+        "lib/net10.0/MailKit.xml",
+        "lib/net462/MailKit.dll",
+        "lib/net462/MailKit.pdb",
+        "lib/net462/MailKit.xml",
+        "lib/net47/MailKit.dll",
+        "lib/net47/MailKit.pdb",
+        "lib/net47/MailKit.xml",
+        "lib/net48/MailKit.dll",
+        "lib/net48/MailKit.pdb",
+        "lib/net48/MailKit.xml",
+        "lib/net8.0/MailKit.dll",
+        "lib/net8.0/MailKit.dll.config",
+        "lib/net8.0/MailKit.pdb",
+        "lib/net8.0/MailKit.xml",
+        "lib/netstandard2.0/MailKit.dll",
+        "lib/netstandard2.0/MailKit.pdb",
+        "lib/netstandard2.0/MailKit.xml",
+        "lib/netstandard2.1/MailKit.dll",
+        "lib/netstandard2.1/MailKit.dll.config",
+        "lib/netstandard2.1/MailKit.pdb",
+        "lib/netstandard2.1/MailKit.xml",
+        "mailkit.5.2.1.nupkg.sha512",
+        "mailkit.nuspec"
       ]
     },
     "Microsoft.AspNetCore.Authentication.JwtBearer/10.0.16": {
@@ -1470,10 +1600,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.Bcl.Cryptography/10.0.2": {
-      "sha512": "LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw==",
+    "Microsoft.Bcl.Cryptography/10.0.16": {
+      "sha512": "RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA==",
       "type": "package",
-      "path": "microsoft.bcl.cryptography/10.0.2",
+      "path": "microsoft.bcl.cryptography/10.0.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -1496,7 +1626,7 @@
         "lib/netstandard2.0/Microsoft.Bcl.Cryptography.xml",
         "lib/netstandard2.1/Microsoft.Bcl.Cryptography.dll",
         "lib/netstandard2.1/Microsoft.Bcl.Cryptography.xml",
-        "microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+        "microsoft.bcl.cryptography.10.0.16.nupkg.sha512",
         "microsoft.bcl.cryptography.nuspec",
         "useSharedDesignerContext.txt"
       ]
@@ -3109,6 +3239,95 @@
         "microsoft.visualstudio.solutionpersistence.nuspec"
       ]
     },
+    "MimeKit/5.2.1": {
+      "sha512": "JE76xclixFWEugM6ejcAHBn7u+GdmjxUHKtP5Uy8rdzL1se/hjVFTT6gXV+BJQMCkxgztkwEI+bYdmU5Xt4ZlA==",
+      "type": "package",
+      "path": "mimekit/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "mimekit.5.2.1.nupkg.sha512",
+        "mimekit.nuspec"
+      ]
+    },
+    "MimeKit.Core/5.2.1": {
+      "sha512": "iMtY/O8Y68iLcd7zLmdMDyB/KVzzBpqbkWR9n65j5SykDRZG5zGt+iHDREuIw4wjLgGDauA1N3n9WDN23rlVVQ==",
+      "type": "package",
+      "path": "mimekit.core/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/FAQ.md",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "lib/net10.0/MimeKit.Core.dll",
+        "lib/net10.0/MimeKit.Core.dll.config",
+        "lib/net10.0/MimeKit.Core.pdb",
+        "lib/net10.0/MimeKit.Core.xml",
+        "lib/net462/MimeKit.Core.dll",
+        "lib/net462/MimeKit.Core.pdb",
+        "lib/net462/MimeKit.Core.xml",
+        "lib/net47/MimeKit.Core.dll",
+        "lib/net47/MimeKit.Core.pdb",
+        "lib/net47/MimeKit.Core.xml",
+        "lib/net48/MimeKit.Core.dll",
+        "lib/net48/MimeKit.Core.pdb",
+        "lib/net48/MimeKit.Core.xml",
+        "lib/net8.0/MimeKit.Core.dll",
+        "lib/net8.0/MimeKit.Core.dll.config",
+        "lib/net8.0/MimeKit.Core.pdb",
+        "lib/net8.0/MimeKit.Core.xml",
+        "lib/netstandard2.0/MimeKit.Core.dll",
+        "lib/netstandard2.0/MimeKit.Core.pdb",
+        "lib/netstandard2.0/MimeKit.Core.xml",
+        "lib/netstandard2.1/MimeKit.Core.dll",
+        "lib/netstandard2.1/MimeKit.Core.dll.config",
+        "lib/netstandard2.1/MimeKit.Core.pdb",
+        "lib/netstandard2.1/MimeKit.Core.xml",
+        "mimekit.core.5.2.1.nupkg.sha512",
+        "mimekit.core.nuspec"
+      ]
+    },
+    "MimeKit.Cryptography/5.2.1": {
+      "sha512": "6un4KL40qoxTI4foQjTijN8I/X9VZB3Qexqi3sfMYF0ACp6/FXsd3C1mYx9R2mhI3mBqt4wAD7zzrenMBPvcIw==",
+      "type": "package",
+      "path": "mimekit.cryptography/5.2.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "docs/FAQ.md",
+        "docs/README.md",
+        "icons/mimekit-50.png",
+        "lib/net10.0/MimeKit.Cryptography.dll",
+        "lib/net10.0/MimeKit.Cryptography.dll.config",
+        "lib/net10.0/MimeKit.Cryptography.pdb",
+        "lib/net10.0/MimeKit.Cryptography.xml",
+        "lib/net462/MimeKit.Cryptography.dll",
+        "lib/net462/MimeKit.Cryptography.pdb",
+        "lib/net462/MimeKit.Cryptography.xml",
+        "lib/net47/MimeKit.Cryptography.dll",
+        "lib/net47/MimeKit.Cryptography.pdb",
+        "lib/net47/MimeKit.Cryptography.xml",
+        "lib/net48/MimeKit.Cryptography.dll",
+        "lib/net48/MimeKit.Cryptography.pdb",
+        "lib/net48/MimeKit.Cryptography.xml",
+        "lib/net8.0/MimeKit.Cryptography.dll",
+        "lib/net8.0/MimeKit.Cryptography.dll.config",
+        "lib/net8.0/MimeKit.Cryptography.pdb",
+        "lib/net8.0/MimeKit.Cryptography.xml",
+        "lib/netstandard2.0/MimeKit.Cryptography.dll",
+        "lib/netstandard2.0/MimeKit.Cryptography.pdb",
+        "lib/netstandard2.0/MimeKit.Cryptography.xml",
+        "lib/netstandard2.1/MimeKit.Cryptography.dll",
+        "lib/netstandard2.1/MimeKit.Cryptography.dll.config",
+        "lib/netstandard2.1/MimeKit.Cryptography.pdb",
+        "lib/netstandard2.1/MimeKit.Cryptography.xml",
+        "mimekit.cryptography.5.2.1.nupkg.sha512",
+        "mimekit.cryptography.nuspec"
+      ]
+    },
     "Mono.TextTemplating/3.0.0": {
       "sha512": "YqueG52R/Xej4VVbKuRIodjiAhV0HR/XVbLbNrJhCZnzjnSjgMJ/dCdV0akQQxavX6hp/LC6rqLGLcXeQYU7XA==",
       "type": "package",
@@ -3464,10 +3683,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "System.Security.Cryptography.Pkcs/10.0.13": {
-      "sha512": "a+EovgC1fBnwdlQ6cn3j4JFBfKqiFaFvoAhjisOoSvazLAcIznaBzPQP0oYnvccmeXfqUH1KebVZOxSeH6rMaw==",
+    "System.Security.Cryptography.Pkcs/10.0.16": {
+      "sha512": "gRnExUQuTqqhqKjmluyrH+oALicoAA+2wXWgT4zEIwOdLkNdcZwnUh4nEjyNh1HjhFEQLDwA2fCibQaNbMPKag==",
       "type": "package",
-      "path": "system.security.cryptography.pkcs/10.0.13",
+      "path": "system.security.cryptography.pkcs/10.0.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -3495,7 +3714,7 @@
         "runtimes/win/lib/net8.0/System.Security.Cryptography.Pkcs.xml",
         "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.dll",
         "runtimes/win/lib/net9.0/System.Security.Cryptography.Pkcs.xml",
-        "system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
+        "system.security.cryptography.pkcs.10.0.16.nupkg.sha512",
         "system.security.cryptography.pkcs.nuspec",
         "useSharedDesignerContext.txt"
       ]
@@ -3560,6 +3779,7 @@
       "DineDesk.Business >= 1.0.0",
       "Microsoft.AspNetCore.Authentication.JwtBearer >= 10.0.16",
       "Microsoft.AspNetCore.OpenApi >= 10.0.16",
+      "Microsoft.Bcl.Cryptography >= 10.0.16",
       "Microsoft.EntityFrameworkCore.Design >= 10.0.16",
       "Microsoft.EntityFrameworkCore.Tools >= 10.0.16",
       "Scalar.AspNetCore >= 3.6.0"
@@ -3628,6 +3848,10 @@
             "version": "[10.0.16, )"
           },
           "Microsoft.AspNetCore.OpenApi": {
+            "target": "Package",
+            "version": "[10.0.16, )"
+          },
+          "Microsoft.Bcl.Cryptography": {
             "target": "Package",
             "version": "[10.0.16, )"
           },
@@ -4084,17 +4308,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "'Microsoft.Bcl.Cryptography' 10.0.2 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-jhxf-6qff-p2jg güvenlik açığı var",
-      "libraryId": "Microsoft.Bcl.Cryptography",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  }
 }

@@ -1,20 +1,22 @@
 {
   "version": 2,
-  "dgSpecHash": "l1hrmiK+8DQ=",
+  "dgSpecHash": "kjXZoI/qOP0=",
   "success": true,
   "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\DineDesk.WebApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\BURHAN\\.nuget\\packages\\automapper\\17.0.0\\automapper.17.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\bouncycastle.cryptography\\2.7.0\\bouncycastle.cryptography.2.7.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.2.0\\fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\mailkit\\5.2.1\\mailkit.5.2.1.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\10.0.16\\microsoft.aspnetcore.authentication.jwtbearer.10.0.16.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.aspnetcore.identity.entityframeworkcore\\10.0.16\\microsoft.aspnetcore.identity.entityframeworkcore.10.0.16.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\8.0.0\\microsoft.bcl.asyncinterfaces.8.0.0.nupkg.sha512",
-    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.16\\microsoft.bcl.cryptography.10.0.16.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.build.framework\\18.0.2\\microsoft.build.framework.18.0.2.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.codeanalysis.analyzers\\3.11.0\\microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.codeanalysis.common\\5.0.0\\microsoft.codeanalysis.common.5.0.0.nupkg.sha512",
@@ -45,6 +47,9 @@
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.visualstudio.solutionpersistence\\1.0.52\\microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\mimekit\\5.2.1\\mimekit.5.2.1.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\mimekit.core\\5.2.1\\mimekit.core.5.2.1.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\mimekit.cryptography\\5.2.1\\mimekit.cryptography.5.2.1.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\scalar.aspnetcore\\3.6.0\\scalar.aspnetcore.3.6.0.nupkg.sha512",
@@ -59,21 +64,8 @@
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.configuration.configurationmanager\\9.0.21\\system.configuration.configurationmanager.9.0.21.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.19.2\\system.identitymodel.tokens.jwt.8.19.2.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.memory.data\\8.0.1\\system.memory.data.8.0.1.nupkg.sha512",
-    "C:\\Users\\BURHAN\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.13\\system.security.cryptography.pkcs.10.0.13.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\system.security.cryptography.pkcs\\10.0.16\\system.security.cryptography.pkcs.10.0.16.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.21\\system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1903",
-      "level": "Warning",
-      "message": "'Microsoft.Bcl.Cryptography' 10.0.2 paketinde önem derecesi yüksek olan bilinen bir https://github.com/advisories/GHSA-jhxf-6qff-p2jg güvenlik açığı var",
-      "projectPath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\DineDesk.WebApi.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\BURHAN\\Desktop\\DineDesk\\DineDesk\\DineDesk.WebApi\\DineDesk.WebApi.csproj",
-      "libraryId": "Microsoft.Bcl.Cryptography",
-      "targetGraphs": [
-        "net10.0"
-      ]
-    }
-  ]
+  "logs": []
 }

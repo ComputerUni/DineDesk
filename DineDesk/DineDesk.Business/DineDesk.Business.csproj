@@ -10,6 +10,8 @@
     <PackageReference Include="AutoMapper" Version="17.0.0" />
     <PackageReference Include="FluentValidation" Version="12.2.0" />
     <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
+    <PackageReference Include="MailKit" Version="5.2.1" />
+    <PackageReference Include="MimeKit" Version="5.2.1" />
   </ItemGroup>
 
   <ItemGroup>

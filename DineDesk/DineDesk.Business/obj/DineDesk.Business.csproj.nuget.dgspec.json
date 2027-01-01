@@ -72,6 +72,14 @@
             "FluentValidation.DependencyInjectionExtensions": {
               "target": "Package",
               "version": "[12.2.0, )"
+            },
+            "MailKit": {
+              "target": "Package",
+              "version": "[5.2.1, )"
+            },
+            "MimeKit": {
+              "target": "Package",
+              "version": "[5.2.1, )"
             }
           },
           "imports": [
