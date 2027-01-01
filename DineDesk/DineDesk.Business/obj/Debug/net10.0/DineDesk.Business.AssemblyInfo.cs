@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DineDesk.Business")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9dccf4261c3835b7e2d5f4f5f5e364b8b7d04e0e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+58594fd19498c065b657b12c0489361e92651a27")]
 [assembly: System.Reflection.AssemblyProductAttribute("DineDesk.Business")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DineDesk.Business")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

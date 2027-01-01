@@ -174,3 +174,10 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Micro
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\3xmlkr5gg3-{0}-mbyw8lttyk-mbyw8lttyk.gz

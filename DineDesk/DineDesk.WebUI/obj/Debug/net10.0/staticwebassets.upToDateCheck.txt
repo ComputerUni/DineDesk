@@ -13,6 +13,7 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\microsoft\s
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\plugin\jquery-mapael\jquery.mapael.min.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\plugin\chartist\plugin\chartist-plugin-tooltip.min.js
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\css\auth.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\core\jquery.3.2.1.min.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\jquery\dist\jquery.min.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
@@ -192,6 +193,7 @@ wwwroot\Ready-Bootstrap-Dashboard-master\index.html
 wwwroot\Ready-Bootstrap-Dashboard-master\notifications.html
 wwwroot\Ready-Bootstrap-Dashboard-master\tables.html
 wwwroot\Ready-Bootstrap-Dashboard-master\typography.html
+wwwroot\css\auth.css
 wwwroot\css\site.css
 wwwroot\css\table-detail.css
 wwwroot\css\table-status.css

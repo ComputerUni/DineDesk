@@ -1,0 +1,33 @@
+﻿@model DineDesk.WebUI.Dtos.AuthDtos.LoginDto
+@{
+    ViewData["Title"] = "Giriş Yap";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<p class="text-center text-gray-400 text-sm mb-6">Hesabınıza giriş yaparak sipariş ve rezervasyonlarınızı yönetin.</p>
+
+<form asp-action="Login" method="post" class="space-y-4">
+    <div>
+        <label asp-for="UserNameOrEmail" class="block text-xs font-medium text-gray-400 mb-1.5">E-Posta veya Kullanıcı Adı</label>
+        <input asp-for="UserNameOrEmail" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="ornek@dinedesk.com" required />
+        <span asp-validation-for="UserNameOrEmail" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <div>
+        <div class="flex items-center justify-between mb-1.5">
+            <label asp-for="Password" class="text-xs font-medium text-gray-400">Şifre</label>
+            <a asp-action="ForgotPassword" class="text-xs font-medium text-amber-500 hover:text-amber-400 hover:underline">Şifremi Unuttum</a>
+        </div>
+        <input asp-for="Password" type="password" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="••••••••" required />
+        <span asp-validation-for="Password" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <button type="submit" class="dd-btn-gold w-full rounded-xl py-3 text-sm font-semibold mt-2 cursor-pointer">
+        <i class="fa-solid fa-right-to-bracket mr-2"></i>Giriş Yap
+    </button>
+</form>
+
+<p class="text-center text-xs text-gray-400 mt-6">
+    Henüz hesabınız yok mu?
+    <a asp-action="Register" class="text-amber-500 hover:text-amber-400 font-medium hover:underline ml-1">Kayıt Olun</a>
+</p>

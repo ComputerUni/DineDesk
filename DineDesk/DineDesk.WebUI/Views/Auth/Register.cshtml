@@ -1,0 +1,55 @@
+﻿@model DineDesk.WebUI.Dtos.AuthDtos.RegisterDto
+@{
+    ViewData["Title"] = "Kayıt Ol";
+    Layout = "~/Views/Shared/_AuthLayout.cshtml";
+}
+
+<p class="text-center text-gray-400 text-sm mb-6">DineDesk ayrıcalıklarından yararlanmak için hesap oluşturun.</p>
+
+<form asp-action="Register" method="post" class="space-y-3.5">
+    <div class="grid grid-cols-2 gap-3">
+        <div>
+            <label asp-for="Name" class="block text-xs font-medium text-gray-400 mb-1">Ad</label>
+            <input asp-for="Name" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="Mehmet" required />
+            <span asp-validation-for="Name" class="text-red-400 text-xs mt-1 block"></span>
+        </div>
+        <div>
+            <label asp-for="Surname" class="block text-xs font-medium text-gray-400 mb-1">Soyad</label>
+            <input asp-for="Surname" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="Güngör" required />
+            <span asp-validation-for="Surname" class="text-red-400 text-xs mt-1 block"></span>
+        </div>
+    </div>
+
+    <div>
+        <label asp-for="UserName" class="block text-xs font-medium text-gray-400 mb-1">Kullanıcı Adı</label>
+        <input asp-for="UserName" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="mehmetgungor" required />
+        <span asp-validation-for="UserName" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <div>
+        <label asp-for="Email" class="block text-xs font-medium text-gray-400 mb-1">E-Posta Adresi</label>
+        <input asp-for="Email" type="email" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="ornek@gmail.com" required />
+        <span asp-validation-for="Email" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <div>
+        <label asp-for="Password" class="block text-xs font-medium text-gray-400 mb-1">Şifre</label>
+        <input asp-for="Password" type="password" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="En az 6 karakter" required />
+        <span asp-validation-for="Password" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <div>
+        <label asp-for="ConfirmPassword" class="block text-xs font-medium text-gray-400 mb-1">Şifre Tekrar</label>
+        <input asp-for="ConfirmPassword" type="password" class="dd-input w-full rounded-xl px-3.5 py-2.5 text-sm" placeholder="••••••••" required />
+        <span asp-validation-for="ConfirmPassword" class="text-red-400 text-xs mt-1 block"></span>
+    </div>
+
+    <button type="submit" class="dd-btn-gold w-full rounded-xl py-3 text-sm font-semibold mt-2 cursor-pointer">
+        <i class="fa-solid fa-user-plus mr-2"></i>Kayıt Ol
+    </button>
+</form>
+
+<p class="text-center text-xs text-gray-400 mt-6">
+    Zaten hesabınız var mı?
+    <a asp-action="Login" class="text-amber-500 hover:text-amber-400 font-medium hover:underline ml-1">Giriş Yapın</a>
+</p>

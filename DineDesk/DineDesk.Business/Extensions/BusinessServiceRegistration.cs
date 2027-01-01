@@ -15,6 +15,7 @@ public static class BusinessServiceRegistration
         services.AddAutoMapper(cfg => { }, Assembly.GetExecutingAssembly());
         services.AddValidatorsFromAssembly(Assembly.GetExecutingAssembly());
         services.Configure<JwtOptions>(configuration.GetSection(nameof(JwtOptions)));
+        services.Configure<EmailOptions>(configuration.GetSection(nameof(EmailOptions)));
 
         services.AddScoped<IAboutService, AboutService>();
         services.AddScoped<IBookingService, BookingService>();

@@ -1,0 +1,72 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+    --dd-bg: #1F2024;
+    --dd-card: #26282E;
+    --dd-input: #1B1C20;
+    --dd-border: #343741;
+    --dd-gold: #D97706;
+    --dd-gold-hover: #F59E0B;
+}
+
+body.dd-auth-body {
+    background: radial-gradient(circle at top right, #2B241C 0%, var(--dd-bg) 55%);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #F3F4F6;
+}
+
+.dd-brand-font {
+    font-family: 'Playfair Display', serif;
+}
+
+.dd-card {
+    background-color: var(--dd-card);
+    border: 1px solid var(--dd-border);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+.dd-input {
+    background-color: var(--dd-input);
+    border: 1px solid var(--dd-border);
+    color: #F3F4F6;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .dd-input::placeholder {
+        color: #6B7280;
+    }
+
+    .dd-input:focus {
+        outline: none;
+        border-color: var(--dd-gold);
+        box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.18);
+    }
+
+.dd-btn-gold {
+    background: linear-gradient(135deg, var(--dd-gold), #B45309);
+    color: #FFFFFF;
+    transition: transform 0.15s ease, filter 0.2s ease;
+}
+
+    .dd-btn-gold:hover {
+        filter: brightness(1.08);
+        transform: translateY(-1px);
+    }
+
+.dd-otp-box {
+    background-color: var(--dd-input);
+    border: 1px solid var(--dd-border);
+    color: var(--dd-gold-hover);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .dd-otp-box:focus {
+        outline: none;
+        border-color: var(--dd-gold);
+        box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.22);
+    }
+
+.validation-summary-errors ul {
+    list-style-type: disc;
+    padding-left: 1.25rem;
+}

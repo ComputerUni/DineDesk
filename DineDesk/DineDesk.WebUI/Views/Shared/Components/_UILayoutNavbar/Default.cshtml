@@ -34,9 +34,55 @@
                         </li>
                     </ul>
                     <div class="user_option">
-                        <a href="" class="user_link">
-                            <i class="fa fa-user" aria-hidden="true"></i>
-                        </a>
+                        @if (User.Identity != null && User.Identity.IsAuthenticated)
+                        {
+                            <div class="dropdown d-inline-block">
+                                <a href="#" class="user_link dropdown-toggle" id="userDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="@User.Identity.Name">
+                                    <i class="fa fa-user" aria-hidden="true"></i>
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-right shadow border-0 mt-2" aria-labelledby="userDropdown" style="background-color:#222831; min-width:190px; border-radius:10px;">
+                                    <span class="dropdown-item-text text-warning font-weight-bold small pb-2 border-bottom border-secondary">
+                                        <i class="fa fa-user-circle mr-1"></i> @User.Identity.Name
+                                    </span>
+
+                                    @if (User.IsInRole("Admin"))
+                                    {
+                                        <a class="dropdown-item text-light small py-2" href="/Statistic/Index/">
+                                            <i class="fa fa-tachometer mr-2 text-warning"></i> Yönetim Paneli
+                                        </a>
+                                    }
+
+                                    <a class="dropdown-item text-light small py-2" href="/BookATable/Index/">
+                                        <i class="fa fa-calendar mr-2 text-warning"></i> Rezervasyonlarım
+                                    </a>
+
+                                    <div class="dropdown-divider border-secondary my-1"></div>
+
+                                    <form asp-controller="Auth" asp-action="Logout" method="post" class="m-0">
+                                        <button type="submit" class="dropdown-item text-danger small py-2" style="cursor:pointer;">
+                                            <i class="fa fa-sign-out mr-2"></i> Çıkış Yap
+                                        </button>
+                                    </form>
+                                </div>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="dropdown d-inline-block">
+                                <a href="#" class="user_link dropdown-toggle" id="guestDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <i class="fa fa-user" aria-hidden="true"></i>
+                                </a>
+                                <div class="dropdown-menu dropdown-menu-right shadow border-0 mt-2" aria-labelledby="guestDropdown" style="background-color:#222831; min-width:175px; border-radius:10px;">
+                                    <a class="dropdown-item text-light small py-2" asp-controller="Auth" asp-action="Login">
+                                        <i class="fa fa-sign-in mr-2 text-warning"></i> Giriş Yap
+                                    </a>
+                                    <a class="dropdown-item text-light small py-2" asp-controller="Auth" asp-action="Register">
+                                        <i class="fa fa-user-plus mr-2 text-warning"></i> Kayıt Ol
+                                    </a>
+                                </div>
+                            </div>
+                        }
+
                         <a class="cart_link" href="#">
                             <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 456.029 456.029" style="enable-background:new 0 0 456.029 456.029;" xml:space="preserve">
                                 <g>
@@ -59,36 +105,7 @@
                                         c1.024,28.16,24.064,50.688,52.224,50.688h1.024C193.536,443.31,216.576,418.734,215.04,389.55z" />
                                     </g>
                                 </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
-                                <g>
-                                </g>
+                                <g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g>
                             </svg>
                         </a>
                         <form class="form-inline">

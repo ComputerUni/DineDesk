@@ -1,8 +1,16 @@
 using DineDesk.WebUI.Extensions;
+using DineDesk.WebUI.Handlers;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddHttpContextAccessor();
+builder.Services.AddTransient<JwtTokenHandler>();
+builder.Services.AddHttpClient("DineDeskApi", client =>
+{
+    client.BaseAddress = new Uri("https://localhost:7088/api/");
+}).AddHttpMessageHandler<JwtTokenHandler>();
+
 builder.Services.AddControllersWithViews();
 
 builder.Services.AddWebUIServices(builder.Configuration);
