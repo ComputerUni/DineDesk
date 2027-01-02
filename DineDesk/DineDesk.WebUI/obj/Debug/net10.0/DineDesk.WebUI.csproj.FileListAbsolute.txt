@@ -181,3 +181,4 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Micro
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\3xmlkr5gg3-{0}-mbyw8lttyk-mbyw8lttyk.gz
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\obj\Debug\net10.0\compressed\impthj69h7-{0}-p4nguj43mi-p4nguj43mi.gz

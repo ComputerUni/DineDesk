@@ -47,6 +47,5 @@ namespace DineDesk.WebApi.Controllers
             var mapped = _mapper.Map<List<ResultMessageDto>>(result.Data);
             return Ok(mapped);
         }
-
     }
 }

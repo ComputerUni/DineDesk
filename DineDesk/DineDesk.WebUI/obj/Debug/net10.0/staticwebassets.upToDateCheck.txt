@@ -60,6 +60,7 @@ C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\d
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\feane-1.0.0\css\font-awesome.min.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\jquery-validation\dist\additional-methods.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\assets\js\ready.js
+C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\js\chat.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\lib\bootstrap\dist\css\bootstrap.css
 C:\Users\BURHAN\Desktop\DineDesk\DineDesk\DineDesk.WebUI\wwwroot\Ready-Bootstrap-Dashboard-master\index.html
@@ -230,6 +231,7 @@ wwwroot\feane-1.0.0\js\bootstrap.js
 wwwroot\feane-1.0.0\js\custom.js
 wwwroot\feane-1.0.0\js\jquery-3.4.1.min.js
 wwwroot\feane-1.0.0\menu.html
+wwwroot\js\chat.js
 wwwroot\js\site.js
 wwwroot\lib\bootstrap\LICENSE
 wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
