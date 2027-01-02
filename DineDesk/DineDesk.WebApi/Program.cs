@@ -40,5 +40,6 @@ app.UseAuthorization();
 app.MapControllers();
 
 app.MapHub<DineDeskHub>("/dinedeskhub");
+app.MapHub<ChatHub>("/chathub");
 
 app.Run();

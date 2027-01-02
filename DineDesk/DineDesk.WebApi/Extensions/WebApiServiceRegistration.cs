@@ -77,7 +77,14 @@ namespace DineDesk.WebApi.Extensions
                     OnMessageReceived = context =>
                     {
                         var token = context.Request.Cookies["access_token"];
-                        if (!string.IsNullOrEmpty(token))
+
+                        var accessToken = context.Request.Query["access_token"];
+                        var path = context.HttpContext.Request.Path;
+                        if (!string.IsNullOrEmpty(accessToken) && path.StartsWithSegments("/chathub"))
+                        {
+                            context.Token = accessToken;
+                        }
+                        else if (!string.IsNullOrEmpty(token))
                         {
                             context.Token = token;
                         }

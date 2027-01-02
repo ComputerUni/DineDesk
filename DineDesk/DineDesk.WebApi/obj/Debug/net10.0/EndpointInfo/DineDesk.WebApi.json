@@ -1447,6 +1447,45 @@
         }
       }
     },
+    "/api/Messages/users": {
+      "get": {
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Messages/history/{otherUserId}": {
+      "get": {
+        "tags": [
+          "Messages"
+        ],
+        "parameters": [
+          {
+            "name": "otherUserId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "pattern": "^-?(?:0|[1-9]\\d*)$",
+              "type": [
+                "integer",
+                "string"
+              ],
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
     "/api/MoneyCases/TotalMoneyCaseAmount": {
       "get": {
         "tags": [
@@ -3215,6 +3254,9 @@
     },
     {
       "name": "MenuTables"
+    },
+    {
+      "name": "Messages"
     },
     {
       "name": "MoneyCases"

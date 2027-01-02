@@ -114,7 +114,11 @@
                         <div class="dropdown-divider"></div>
                         <a class="dropdown-item" href="#"><i class="ti-settings"></i> Dashboard</a>
                         <div class="dropdown-divider"></div>
-                        <a class="dropdown-item" href="#"><i class="fa fa-power-off"></i> Çıkış Yap</a>
+                        <form asp-controller="Auth" asp-action="Logout" method="post" class="m-0 p-0">
+                            <button type="submit" class="dropdown-item border-0 bg-transparent w-100 text-start">
+                                <i class="fa fa-power-off"></i> Çıkış Yap
+                            </button>
+                        </form>
                     </ul>
                     <!-- /.dropdown-user -->
                 </li>

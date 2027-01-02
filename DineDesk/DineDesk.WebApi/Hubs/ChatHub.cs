@@ -46,7 +46,7 @@ namespace DineDesk.WebApi.Hubs
 
         public async Task SendMessage(CreateMessageDto dto)
         {
-            if (!string.IsNullOrWhiteSpace(dto.Content)) return;
+            if (string.IsNullOrWhiteSpace(dto.Content)) return;
             if (!int.TryParse(Context.UserIdentifier, out int senderId)) return;
 
             var message = _mapper.Map<Message>(dto);

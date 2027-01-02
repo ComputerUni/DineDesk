@@ -864,6 +864,32 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "DineDesk.WebApi.Controllers.MessagesController",
+    "Method": "GetConversationHistory",
+    "RelativePath": "api/Messages/history/{otherUserId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "otherUserId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DineDesk.WebApi.Controllers.MessagesController",
+    "Method": "GetChatUsers",
+    "RelativePath": "api/Messages/users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "DineDesk.WebApi.Controllers.MoneyCasesController",
     "Method": "GetTotalMoneyCaseAmount",
     "RelativePath": "api/MoneyCases/TotalMoneyCaseAmount",
