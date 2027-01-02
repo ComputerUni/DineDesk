@@ -36,6 +36,7 @@ public static class BusinessServiceRegistration
         services.AddScoped<ITokenService, TokenService>();
         services.AddScoped<IUserService, UserService>();
         services.AddScoped<IEmailService, EmailService>();
+        services.AddScoped<IMessageService, MessageService>();
         
     }
 }
